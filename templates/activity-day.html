@@ -1,0 +1,12 @@
+{% extends "index.html" %}
+{% block content %}
+<div class="workbench activity-day">
+<header class="intro compact">
+<p class="eyebrow"><a href="{{ get_url(path='activity/') }}">THE WORK LOG</a></p>
+<h1>{{ page.date | date(format="%d %b %Y") }}<span class="cursor" aria-hidden="true">_</span></h1>
+<p class="sync">Public GitHub activity · Asia/Kolkata</p>
+</header>
+<div class="prose">{{ page.content | safe }}</div>
+<p><a href="{{ get_url(path='activity/') }}">← All public activity</a></p>
+</div>
+{% endblock content %}

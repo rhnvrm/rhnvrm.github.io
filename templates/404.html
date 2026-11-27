@@ -1,0 +1,18 @@
+{% extends "index.html" %}
+{% block title %}Page not found | {{ config.title }}{% endblock title %}
+{% block content %}
+<div class="workbench">
+<header class="intro compact">
+<p class="eyebrow">404 · PAGE NOT FOUND</p>
+<h1>Nothing here<span class="cursor" aria-hidden="true">_</span></h1>
+<p>This address does not match a page in the workbench.</p>
+</header>
+<p>Find a project, browse the work log, or head back home.</p>
+<nav class="error-links" aria-label="Find your way back">
+<a href="{{ get_url(path='/') }}">Home →</a>
+<a href="{{ get_url(path='projects/') }}">Projects →</a>
+<a href="{{ get_url(path='activity/') }}">Work log →</a>
+</nav>
+<p>Older writing lives at <a href="https://rohanverma.net">rohanverma.net ↗</a>.</p>
+</div>
+{% endblock content %}

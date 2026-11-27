@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block head_extra %}<link rel="stylesheet" href="{{ get_url(path='css/workbench.css') }}">{% endblock head_extra %}
+{% block head_extra %}<link rel="stylesheet" href="{{ get_url(path='css/workbench.css') }}?h={{ get_hash(path='static/css/workbench.css', sha_type=256) | truncate(length=8, end='') }}">{% endblock head_extra %}
 {% block content %}
 {% set github = load_data(path="data/github.json") %}
 <div class="workbench">

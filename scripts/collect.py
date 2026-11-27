@@ -219,7 +219,7 @@ def render(snapshot, settings):
         if old.stem not in groups:
             old.unlink()
     for day in snapshot['days']:
-        body = ['+++', f'title = "{day["date"]}"', f'date = {day["date"]}', 'template = "page.html"', '+++', '', 'Public GitHub activity · Asia/Kolkata', '']
+        body = ['+++', f'title = "{day["date"]}"', f'date = {day["date"]}', 'template = "activity-day.html"', '+++', '']
         by_repo = defaultdict(list)
         for item in day['items']:
             by_repo[item['repo']].append(item)
