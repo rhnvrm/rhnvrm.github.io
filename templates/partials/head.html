@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#14171c" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 
-<title>{% block title %}{% if page.title %}{{ page.title | escape }} | {{ config.title }}{% elif section.title %}{{ section.title }} | {{ config.title }}{% else %}{{ config.title }}{% if config.extra.subtitle %} {{ config.extra.subtitle }}{% endif %}{% endif %}{% endblock title %}</title>
+<title>{% block title %}{% if not page and not section %}Page not found | {{ config.title }}{% elif page.title %}{{ page.title | escape }} | {{ config.title }}{% elif section.title %}{{ section.title }} | {{ config.title }}{% else %}{{ config.title }}{% if config.extra.subtitle %} {{ config.extra.subtitle }}{% endif %}{% endif %}{% endblock title %}</title>
 
 <!-- Favicon -->
 {% if config.extra.doordarshan is defined and config.extra.doordarshan.identity is defined and config.extra.doordarshan.identity.favicon is defined and config.extra.doordarshan.identity.favicon %}
