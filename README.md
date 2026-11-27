@@ -23,17 +23,29 @@ The collector includes public original repositories from `rhnvrm` and `oddship`,
 including archived ones. Repository push times are labeled as such; the homepage's
 "Working on" section comes from Rohan's own recorded contributions.
 
-The 06:47 IST workflow collects public events and authored commits from recently
-pushed repositories over a rolling 14-day window. Push events discover contribution
-repositories beyond the configured owners. Events include PR actions, reviews,
+The 06:47 IST refresh job collects public events and authored commits. Commit
+collection covers at least 14 days, extending back to one day before the last
+successful snapshot after an outage. IDs deduplicate overlapping records. Push
+events discover contribution repositories beyond the configured owners; historical
+contribution repositories are checked even after their events expire. Archived
+repositories are included when pushed within the recovery window.
+Events include PR actions, reviews,
 issues, and published releases; stars and private activity are excluded. This is
 an observed public work log, not an exhaustive account of all GitHub work. GitHub
-limits event history; the first snapshot is a recent backfill. Collected records
+limits the public event feed to 300 records. Events that have expired cannot be
+recovered through this feed. When retained events no longer overlap the previous
+snapshot, `event_gaps` records the uncovered interval and the work log displays a
+notice. Commit backfills run independently of event retention. New external
+repositories whose events have already expired may still be missed.
+Collected records
 are deduplicated and retained in Git, with days grouped in Asia/Kolkata.
 
-API failures stop the refresh before writes and deployment, retaining the last
-published site. The saved snapshot allows builds without live API access. The
-first snapshot was seeded from public repo metadata and authored commits.
+API failures stop the refresh before writes and leave that job visibly failed.
+The separate build job still renders the saved snapshot and can deploy it, keeping
+its original update timestamp. Pushes and pull requests only build saved data and
+do not call the collection API. Scheduled and manual runs refresh data first; a
+successful refresh passes its committed revision to the build. The first snapshot
+was seeded from public repo metadata and authored commits.
 
 `data/profile-activity.md` is generated from this same snapshot. The profile repo
 reads this public file with its own workflow and own `GITHUB_TOKEN`, so no token
@@ -42,9 +54,12 @@ running the profile updater. Activity history is also published at `/github.json
 
 ## Publish
 
-After merging, set **Settings → Pages → Build and deployment → Source** to
-**GitHub Actions** and run **Refresh and publish GitHub workbench** once. Subsequent
-pushes and the daily schedule publish automatically. Pull requests build from the
+Use **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+The legacy branch source runs Jekyll against the repository and serves the README
+instead of the Zola site. Only the Actions publisher should deploy this site.
+Run **Refresh and publish GitHub workbench** to refresh and publish manually.
+Pushes to `master` publish the saved snapshot; the daily schedule refreshes it and
+publishes the result. Pull requests and other branches build from the
 saved snapshot and upload a downloadable `site-preview` artifact without deploying.
 No additional secrets are needed. GitHub schedules can be delayed and may be
 disabled after 60 days of repository inactivity; check the displayed update date

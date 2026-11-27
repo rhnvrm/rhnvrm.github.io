@@ -11,31 +11,52 @@ concurrency:
   group: workbench-${{ github.ref }}
   cancel-in-progress: false
 jobs:
-  build:
+  refresh:
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
+    outputs:
+      sha: ${{ steps.history.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Refresh public data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/collect.py
+      - name: Keep public history
+        id: history
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/github.json data/profile-activity.md static/github.json content/activity
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update public GitHub work log'
+            git push
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: refresh
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v5
         with:
+          # On refresh failure, publish the saved snapshot at the triggering SHA.
+          ref: ${{ needs.refresh.outputs.sha || github.sha }}
           submodules: recursive
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Test collection and rendering
         run: python -m unittest discover -s tests -v
-      - name: Refresh public data
-        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/collect.py
-      - name: Live public collection smoke test
-        if: github.event_name == 'push' && github.ref != 'refs/heads/master'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/collect.py
       - name: Render saved data
-        if: github.ref != 'refs/heads/master' || github.event_name == 'pull_request'
         run: python scripts/collect.py --offline
       - name: Install pinned Zola
         run: |
@@ -45,16 +66,6 @@ jobs:
           sudo install /tmp/zola /usr/local/bin/zola
       - name: Build Zola site
         run: zola build
-      - name: Keep public history
-        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/github.json data/profile-activity.md static/github.json content/activity
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update public GitHub work log'
-            git push
-          fi
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         with:
@@ -65,7 +76,7 @@ jobs:
           name: site-preview
           path: public
   deploy:
-    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    if: always() && !cancelled() && needs.build.result == 'success' && github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:

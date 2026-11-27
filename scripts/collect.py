@@ -41,7 +41,7 @@ def api(path):
             time.sleep(2 ** attempt)
 
 
-def pages(path):
+def pages(path, max_pages=None):
     output = []
     page = 1
     while True:
@@ -49,13 +49,28 @@ def pages(path):
         if not isinstance(batch, list):
             raise ValueError('Expected a GitHub collection')
         output.extend(batch)
-        if len(batch) < 100:
+        if len(batch) < 100 or (max_pages is not None and page >= max_pages):
             return output
         page += 1
 
 
 def public_repo(repo):
     return repo.get('private') is False and repo.get('visibility') == 'public'
+
+
+def parse_time(value):
+    parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if parsed.utcoffset() is None:
+        raise ValueError('Expected a timestamp with a timezone')
+    return parsed.astimezone(timezone.utc)
+
+
+def collection_since(previous, now):
+    since = now - timedelta(days=14)
+    if previous.get('updated_at'):
+        # Overlap the last successful collection; record IDs remove duplicates.
+        since = min(since, parse_time(previous['updated_at']) - timedelta(days=1))
+    return since
 
 
 def project(repo):
@@ -100,31 +115,40 @@ def normalize_event(event, user):
 
 def collect(settings, previous):
     user = settings['user']
+    since = collection_since(previous, datetime.now(timezone.utc))
     repos = []
     for owner in settings['owners']:
         repos.extend(pages(f'/users/{owner}/repos?type=owner&sort=pushed'))
     repos = [r for r in repos if public_repo(r) and not r['fork']]
     confirmed_public = {r['full_name'] for r in repos}
-    events = pages(f'/users/{user}/events/public')
+    # GitHub exposes at most 300 events; requesting page 4 returns HTTP 422.
+    events = pages(f'/users/{user}/events/public', max_pages=3)
     activity = {a['id']: a for a in previous.get('activity', [])}
     for event in events:
         item = normalize_event(event, user)
         if item:
             activity[item['id']] = item
     # Recent pushes discover contribution repositories outside the configured owners.
-    candidates = {r['full_name']: r for r in repos if not r['archived']}
+    candidates = {r['full_name']: r for r in repos}
+    # Historical external repositories must survive loss of their push events.
+    names = {a['repo'] for a in previous.get('activity', [])}
     for event in events:
         if event.get('public') and event.get('type') == 'PushEvent' and event.get('actor', {}).get('login', '').lower() == user.lower():
-            name = event['repo']['name']
-            if name not in candidates:
-                repo = api('/repos/' + name)
-                if public_repo(repo):
-                    candidates[name] = repo
-    since = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
+            names.add(event['repo']['name'])
+    for name in sorted(names - candidates.keys()):
+        try:
+            repo = api('/repos/' + name)
+        except HTTPError as error:
+            if error.code == 404:
+                continue
+            raise
+        if public_repo(repo):
+            candidates[name] = repo
+            confirmed_public.add(name)
     for name, repo in candidates.items():
-        if repo['pushed_at'] < since or name in settings['exclude']:
+        if name in settings['exclude'] or parse_time(repo['pushed_at']) < since:
             continue
-        for commit in pages('/repos/' + name + '/commits?' + urlencode({'author':user, 'since':since})):
+        for commit in pages('/repos/' + name + '/commits?' + urlencode({'author':user, 'since':since.isoformat()})):
             if (commit.get('author') or {}).get('login', '').lower() != user.lower():
                 continue
             # Authored time keeps old commits pushed today from becoming today's work.
@@ -144,7 +168,14 @@ def collect(settings, previous):
         if public_repo(repo):
             confirmed_public.add(name)
     activity = {key:value for key,value in activity.items() if value['repo'] in confirmed_public}
+    event_gaps = list(previous.get('event_gaps', []))
+    if previous.get('updated_at') and events:
+        oldest = min(parse_time(e['created_at']) for e in events)
+        last_update = parse_time(previous['updated_at'])
+        if oldest > last_update:
+            event_gaps.append(dict(since=last_update.isoformat(), until=oldest.isoformat()))
     return dict(updated_at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                event_gaps=event_gaps,
                 public_repositories=sorted(confirmed_public),
                 projects=[project(r) for r in repos if r['full_name'] not in settings['exclude']],
                 activity=sorted(activity.values(), key=lambda a:a['at'], reverse=True))
@@ -176,7 +207,7 @@ def render(snapshot, settings):
     lines = []
     for day in snapshot['days'][:3]:
         for item in day['items'][:3]:
-            lines.append(f"- {day['date']} · **{md(item['repo'])}** — {item['kind']}: [{md(item['title'])}]({item['url']})")
+            lines.append(f"- {day['date']} · **{md(item['repo'])}** · {item['kind']}: [{md(item['title'])}]({item['url']})")
         if len(lines) >= 6:
             break
     fragment = '\n'.join(lines[:6]) or 'Recent public activity will appear after the next successful update.'

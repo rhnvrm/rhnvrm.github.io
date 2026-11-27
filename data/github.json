@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-11-11T07:44:15+00:00",
+  "updated_at": "2026-11-27T10:46:28+00:00",
+  "event_gaps": [],
   "public_repositories": [
+    "codingcoffee/wg-tui",
     "oddship/bb-plugins",
     "oddship/bosun",
     "oddship/doordarshan-zola",
@@ -65,11 +67,14 @@
     "rhnvrm/koanf-test-version-retract",
     "rhnvrm/labeled-tweet-generator",
     "rhnvrm/linkpage",
+    "rhnvrm/listmonk",
     "rhnvrm/listmonk-mcp",
     "rhnvrm/lyric-api",
     "rhnvrm/lyric-api-go",
     "rhnvrm/lzo1z",
     "rhnvrm/machine-learning-nanodegree",
+    "rhnvrm/marketplace",
+    "rhnvrm/mattermax",
     "rhnvrm/mattermost-cli",
     "rhnvrm/meetup",
     "rhnvrm/merapaisa",
@@ -104,6 +109,7 @@
     "rhnvrm/workshop-tools",
     "rhnvrm/youtube-local",
     "rhnvrm/yt2embed",
+    "zerodha/gokiteconnect",
     "zerodha/kite-mcp-server"
   ],
   "projects": [
@@ -117,9 +123,54 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-11-11T04:56:42Z",
+      "pushed_at": "2026-11-27T03:39:48Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Nix",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-26T15:27:20Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "oddship.net",
+      "full_name": "oddship/oddship.net",
+      "url": "https://github.com/oddship/oddship.net",
+      "description": "oddship.net website",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-23T18:30:56Z",
+      "homepage": "https://oddship.net",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "bb-plugins",
+      "full_name": "oddship/bb-plugins",
+      "url": "https://github.com/oddship/bb-plugins",
+      "description": "BB plugins maintained by Oddship",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-23T12:39:57Z",
+      "homepage": "",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -132,8 +183,109 @@
       "language": "TypeScript",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-11T04:55:34Z",
+      "pushed_at": "2026-11-19T20:29:40Z",
       "homepage": "https://oddship.github.io/doot/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "moat",
+      "full_name": "oddship/moat",
+      "url": "https://github.com/oddship/moat",
+      "description": "markdown + oat static site generator",
+      "language": "Go",
+      "stars": 5,
+      "archived": false,
+      "pushed_at": "2026-11-17T03:46:52Z",
+      "homepage": "https://oddship.github.io/moat/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "nixos-update-manager",
+      "full_name": "oddship/nixos-update-manager",
+      "url": "https://github.com/oddship/nixos-update-manager",
+      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
+      "language": "Rust",
+      "stars": 2,
+      "archived": false,
+      "pushed_at": "2026-11-16T14:29:02Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [
+        "flakes",
+        "gnome",
+        "gtk4",
+        "nix",
+        "nixos",
+        "rust"
+      ]
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "oatbase",
+      "full_name": "oddship/oatbase",
+      "url": "https://github.com/oddship/oatbase",
+      "description": "Advanced, semantic components for Oat UI",
+      "language": "JavaScript",
+      "stars": 2,
+      "archived": false,
+      "pushed_at": "2026-11-16T11:01:53Z",
+      "homepage": "https://oddship.github.io/oatbase/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "wg-tui",
+      "full_name": "oddship/wg-tui",
+      "url": "https://github.com/oddship/wg-tui",
+      "description": "Warpgate target picker for the terminal.",
+      "language": "Go",
+      "stars": 8,
+      "archived": false,
+      "pushed_at": "2026-11-16T09:42:14Z",
+      "homepage": "https://oddship.github.io/wg-tui/",
+      "owner": "oddship",
+      "topics": [
+        "cli",
+        "tui",
+        "warpgate"
+      ]
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "listmonk-mcp",
+      "full_name": "rhnvrm/listmonk-mcp",
+      "url": "https://github.com/rhnvrm/listmonk-mcp",
+      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
+      "language": "Python",
+      "stars": 45,
+      "archived": false,
+      "pushed_at": "2026-11-16T08:28:45Z",
+      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
+      "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "reading-list",
+      "full_name": "oddship/reading-list",
+      "url": "https://github.com/oddship/reading-list",
+      "description": "Source code and project notes on GitHub.",
+      "language": "HTML",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-15T19:50:11Z",
+      "homepage": "https://reading-list.oddship.net",
       "owner": "oddship",
       "topics": []
     },
@@ -147,7 +299,7 @@
       "language": "Go",
       "stars": 3,
       "archived": false,
-      "pushed_at": "2026-11-10T18:17:40Z",
+      "pushed_at": "2026-11-11T10:04:06Z",
       "homepage": "",
       "owner": "oddship",
       "topics": []
@@ -165,36 +317,6 @@
       "pushed_at": "2026-11-10T06:03:34Z",
       "homepage": "https://rhnvrm.github.io/bodhi/",
       "owner": "rhnvrm",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "oddship.net",
-      "full_name": "oddship/oddship.net",
-      "url": "https://github.com/oddship/oddship.net",
-      "description": "oddship.net website",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-09T16:40:39Z",
-      "homepage": "https://oddship.net",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "reading-list",
-      "full_name": "oddship/reading-list",
-      "url": "https://github.com/oddship/reading-list",
-      "description": "Source code and project notes on GitHub.",
-      "language": "HTML",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-07T05:52:09Z",
-      "homepage": "https://reading-list.oddship.net",
-      "owner": "oddship",
       "topics": []
     },
     {
@@ -245,36 +367,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "moat",
-      "full_name": "oddship/moat",
-      "url": "https://github.com/oddship/moat",
-      "description": "markdown + oat static site generator",
-      "language": "Go",
-      "stars": 5,
-      "archived": false,
-      "pushed_at": "2026-11-04T11:42:45Z",
-      "homepage": "https://oddship.github.io/moat/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Nix",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-10-30T18:24:11Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "doordarshan-zola",
       "full_name": "oddship/doordarshan-zola",
       "url": "https://github.com/oddship/doordarshan-zola",
@@ -283,21 +375,6 @@
       "stars": 2,
       "archived": false,
       "pushed_at": "2026-10-30T04:51:17Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "bb-plugins",
-      "full_name": "oddship/bb-plugins",
-      "url": "https://github.com/oddship/bb-plugins",
-      "description": "BB plugins maintained by Oddship",
-      "language": "TypeScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-10-29T08:07:12Z",
       "homepage": "",
       "owner": "oddship",
       "topics": []
@@ -327,34 +404,12 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "nixos-update-manager",
-      "full_name": "oddship/nixos-update-manager",
-      "url": "https://github.com/oddship/nixos-update-manager",
-      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
-      "language": "Rust",
-      "stars": 2,
-      "archived": false,
-      "pushed_at": "2026-10-27T13:17:24Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": [
-        "flakes",
-        "gnome",
-        "gtk4",
-        "nix",
-        "nixos",
-        "rust"
-      ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "simples3",
       "full_name": "rhnvrm/simples3",
       "url": "https://github.com/rhnvrm/simples3",
       "description": "Simple no frills AWS S3 Golang Library using REST with V4 Signing (without AWS Go SDK)",
       "language": "Go",
-      "stars": 211,
+      "stars": 216,
       "archived": false,
       "pushed_at": "2026-10-22T11:43:43Z",
       "homepage": "",
@@ -365,21 +420,6 @@
         "aws-signature-v4",
         "golang"
       ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "oatbase",
-      "full_name": "oddship/oatbase",
-      "url": "https://github.com/oddship/oatbase",
-      "description": "Advanced, semantic components for Oat UI",
-      "language": "JavaScript",
-      "stars": 2,
-      "archived": false,
-      "pushed_at": "2026-10-20T16:52:44Z",
-      "homepage": "https://oddship.github.io/oatbase/",
-      "owner": "oddship",
-      "topics": []
     },
     {
       "private": false,
@@ -429,25 +469,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "wg-tui",
-      "full_name": "oddship/wg-tui",
-      "url": "https://github.com/oddship/wg-tui",
-      "description": "Warpgate target picker for the terminal.",
-      "language": "Go",
-      "stars": 8,
-      "archived": false,
-      "pushed_at": "2026-09-09T10:45:30Z",
-      "homepage": "https://oddship.github.io/wg-tui/",
-      "owner": "oddship",
-      "topics": [
-        "cli",
-        "tui",
-        "warpgate"
-      ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "alpha-centauri",
       "full_name": "rhnvrm/alpha-centauri",
       "url": "https://github.com/rhnvrm/alpha-centauri",
@@ -483,7 +504,7 @@
       "url": "https://github.com/rhnvrm/linkpage",
       "description": "LinkPage is a FOSS self-hosted alternative to link listing websites such as LinkTree and Campsite.bio",
       "language": "Go",
-      "stars": 139,
+      "stars": 142,
       "archived": false,
       "pushed_at": "2026-08-10T14:26:06Z",
       "homepage": "",
@@ -513,7 +534,7 @@
       "url": "https://github.com/rhnvrm/mattermost-cli",
       "description": "Mattermost CLI for humans and agents",
       "language": "Python",
-      "stars": 12,
+      "stars": 13,
       "archived": false,
       "pushed_at": "2026-06-29T03:57:14Z",
       "homepage": "https://rhnvrm.github.io/mattermost-cli/",
@@ -637,21 +658,6 @@
       "archived": false,
       "pushed_at": "2026-01-23T07:38:36Z",
       "homepage": "",
-      "owner": "rhnvrm",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "listmonk-mcp",
-      "full_name": "rhnvrm/listmonk-mcp",
-      "url": "https://github.com/rhnvrm/listmonk-mcp",
-      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
-      "language": "Python",
-      "stars": 44,
-      "archived": false,
-      "pushed_at": "2026-01-13T04:02:00Z",
-      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
       "owner": "rhnvrm",
       "topics": []
     },
@@ -1113,7 +1119,7 @@
       "url": "https://github.com/rhnvrm/lyric-api",
       "description": ":musical_score: API and NPM Module for fetching lyrics from lyrics.wikia.com",
       "language": "JavaScript",
-      "stars": 98,
+      "stars": 99,
       "archived": true,
       "pushed_at": "2018-07-18T11:36:00Z",
       "homepage": "https://lyric-api.herokuapp.com/api/",
@@ -1649,6 +1655,630 @@
     }
   ],
   "activity": [
+    {
+      "id": "event:20978485837",
+      "repo": "oddship/logchef-nix",
+      "kind": "Published release",
+      "title": "Logchef v2.8.2: downtime and migration notes",
+      "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.8.2",
+      "at": "2026-11-23T07:10:56Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:845f59bc5e8201b97e301c9f823ce20d57440333",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "chore(logchef): release v2.8.2 with native Linux validation",
+      "url": "https://github.com/oddship/logchef-nix/commit/845f59bc5e8201b97e301c9f823ce20d57440333",
+      "at": "2026-11-23T07:01:02Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:c87c0df46dd9862b809f13753faa9cd97993f6c7",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "ci(nix): validate native aarch64 release builds",
+      "url": "https://github.com/oddship/logchef-nix/commit/c87c0df46dd9862b809f13753faa9cd97993f6c7",
+      "at": "2026-11-23T06:52:19Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:5efbef2a102d6557e217105e7bab16aa9fc0ef91",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(updater): preserve versioned upgrade guidance",
+      "url": "https://github.com/oddship/logchef-nix/commit/5efbef2a102d6557e217105e7bab16aa9fc0ef91",
+      "at": "2026-11-23T05:07:05Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:fd74bbecd149bcb2ba73d53454f834254db86b29",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(updater): preserve versioned upgrade guidance",
+      "url": "https://github.com/oddship/logchef-nix/commit/fd74bbecd149bcb2ba73d53454f834254db86b29",
+      "at": "2026-11-23T04:59:58Z"
+    },
+    {
+      "id": "event:20680302679",
+      "repo": "oddship/bb-plugins",
+      "kind": "Published release",
+      "title": "Dummie 0.7.0",
+      "url": "https://github.com/oddship/bb-plugins/releases/tag/dummie/v0.7.0",
+      "at": "2026-11-19T19:15:56Z"
+    },
+    {
+      "id": "event:20680301280",
+      "repo": "oddship/bb-plugins",
+      "kind": "Published release",
+      "title": "BB Top 0.1.2",
+      "url": "https://github.com/oddship/bb-plugins/releases/tag/top/v0.1.2",
+      "at": "2026-11-19T19:15:55Z"
+    },
+    {
+      "id": "event:20680301107",
+      "repo": "oddship/bb-plugins",
+      "kind": "Published release",
+      "title": "GitLab 0.2.1",
+      "url": "https://github.com/oddship/bb-plugins/releases/tag/oddship-gitlab/v0.2.1",
+      "at": "2026-11-19T19:15:55Z"
+    },
+    {
+      "id": "event:20680301078",
+      "repo": "oddship/bb-plugins",
+      "kind": "Published release",
+      "title": "px0 Review 0.1.2",
+      "url": "https://github.com/oddship/bb-plugins/releases/tag/px0-review/v0.1.2",
+      "at": "2026-11-19T19:15:55Z"
+    },
+    {
+      "id": "event:20680098281",
+      "repo": "rhnvrm/px0",
+      "kind": "Published release",
+      "title": "px0 0.1.20: BB embedding revision 3",
+      "url": "https://github.com/rhnvrm/px0/releases/tag/v0.1.20-bb.3",
+      "at": "2026-11-19T19:13:49Z"
+    },
+    {
+      "id": "commit:oddship/bb-plugins:4f24f612d0b8b2b2b64a6044893aa4fb0ccc92ec",
+      "repo": "oddship/bb-plugins",
+      "kind": "Commit",
+      "title": "feat(logchef): add log explorer with machine routing",
+      "url": "https://github.com/oddship/bb-plugins/commit/4f24f612d0b8b2b2b64a6044893aa4fb0ccc92ec",
+      "at": "2026-11-19T18:50:33Z"
+    },
+    {
+      "id": "event:20611855610",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Published release",
+      "title": "v0.4.0-dev37",
+      "url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0-dev37",
+      "at": "2026-11-19T07:08:56Z"
+    },
+    {
+      "id": "commit:oddship/moat:60469e38466965191d13468faa5fa3548cc18263",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "fix(docs): align controls and add deployment prompt choices (#5)",
+      "url": "https://github.com/oddship/moat/commit/60469e38466965191d13468faa5fa3548cc18263",
+      "at": "2026-11-17T03:46:08Z"
+    },
+    {
+      "id": "commit:oddship/moat:8a74ac2837ae0d3aaf14462704ee8ca9382ef10d",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "fix(docs): align controls and add deployment prompt choices",
+      "url": "https://github.com/oddship/moat/commit/8a74ac2837ae0d3aaf14462704ee8ca9382ef10d",
+      "at": "2026-11-16T11:31:27Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:1046e44cf9dc5713bb947633c7926e9c0a403588",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "chore(release): prepare Oatbase 0.3.0",
+      "url": "https://github.com/oddship/oatbase/commit/1046e44cf9dc5713bb947633c7926e9c0a403588",
+      "at": "2026-11-16T10:57:15Z"
+    },
+    {
+      "id": "commit:oddship/moat:d18a5c413d26fd7e09657a8140cb2a0dc0371ec3",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat(ui): use a lightweight vendored Oatbase foundation (#3)",
+      "url": "https://github.com/oddship/moat/commit/d18a5c413d26fd7e09657a8140cb2a0dc0371ec3",
+      "at": "2026-11-16T10:51:25Z"
+    },
+    {
+      "id": "commit:oddship/moat:8eda8a325b04d30ab366852bf50914612ac8903c",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "refactor(ui): simplify embedded asset copying",
+      "url": "https://github.com/oddship/moat/commit/8eda8a325b04d30ab366852bf50914612ac8903c",
+      "at": "2026-11-16T10:50:34Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "docs: consolidate guides and archive the v1 specification",
+      "url": "https://github.com/oddship/wg-tui/commit/988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+      "at": "2026-11-16T09:42:13Z"
+    },
+    {
+      "id": "commit:oddship/moat:a9d7516e47f8208d961f092789664fa479f979b1",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "chore(ui): pin the merged Oatbase foundation",
+      "url": "https://github.com/oddship/moat/commit/a9d7516e47f8208d961f092789664fa479f979b1",
+      "at": "2026-11-16T09:27:13Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:b41384474ca58877b26dbb34eed5f99b4cbbb03f",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(foundation): add a lightweight Oat-inclusive entry point (#16)",
+      "url": "https://github.com/oddship/oatbase/commit/b41384474ca58877b26dbb34eed5f99b4cbbb03f",
+      "at": "2026-11-16T09:25:47Z"
+    },
+    {
+      "id": "commit:oddship/moat:1fd880a29db28161e93c7d04f1fa2004b5d6acb9",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "perf(ui): vendor the lightweight foundation with opt-in CDN loading",
+      "url": "https://github.com/oddship/moat/commit/1fd880a29db28161e93c7d04f1fa2004b5d6acb9",
+      "at": "2026-11-16T09:19:47Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:0cc1e9476ee45faffaf5ff3638eb37d70f97071a",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(docs): preserve reading time in overview media",
+      "url": "https://github.com/oddship/wg-tui/commit/0cc1e9476ee45faffaf5ff3638eb37d70f97071a",
+      "at": "2026-11-16T09:18:00Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:0e4b8945c97fec72e050a0ca5d8b6c5b0de38206",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "fix(build): declare foundation as a side-effect entry",
+      "url": "https://github.com/oddship/oatbase/commit/0e4b8945c97fec72e050a0ca5d8b6c5b0de38206",
+      "at": "2026-11-16T09:15:17Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:20bec9a9c9e79b63b1ffa57640abee66001fac07",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(foundation): add a lightweight Oat-inclusive entry point",
+      "url": "https://github.com/oddship/oatbase/commit/20bec9a9c9e79b63b1ffa57640abee66001fac07",
+      "at": "2026-11-16T09:14:50Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:ef5b6421e12445abb74888ebec1ac6a37f059959",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "feat: support multiple Warpgate profiles (#2)",
+      "url": "https://github.com/oddship/wg-tui/commit/ef5b6421e12445abb74888ebec1ac6a37f059959",
+      "at": "2026-11-16T08:53:07Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:53aa812df019de69beb9e7121c9963942dcaa55f",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "docs: prepare v0.0.8 release notes",
+      "url": "https://github.com/oddship/wg-tui/commit/53aa812df019de69beb9e7121c9963942dcaa55f",
+      "at": "2026-11-16T08:50:22Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:d60dc437c96876e10421d8c4f1aabf02aa70ff9d",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "docs: update profile guides and regenerate UI captures",
+      "url": "https://github.com/oddship/wg-tui/commit/d60dc437c96876e10421d8c4f1aabf02aa70ff9d",
+      "at": "2026-11-16T08:39:40Z"
+    },
+    {
+      "id": "commit:oddship/moat:37d473763c0f9772969d9e6e19abf25a4f4ddcdc",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "fix(ui): load prompt recipe and keep mobile navigation compact",
+      "url": "https://github.com/oddship/moat/commit/37d473763c0f9772969d9e6e19abf25a4f4ddcdc",
+      "at": "2026-11-16T08:30:50Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:d0689d459e8905b7b7a590f2c6d3b9be99b89ac9",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(ui): serialize config saves and support offline profile renames",
+      "url": "https://github.com/oddship/wg-tui/commit/d0689d459e8905b7b7a590f2c6d3b9be99b89ac9",
+      "at": "2026-11-16T08:30:21Z"
+    },
+    {
+      "id": "commit:oddship/moat:85737ab8c828d26e25ef155c0766feb1c05fd156",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat(ui): migrate the built-in layout to Oatbase",
+      "url": "https://github.com/oddship/moat/commit/85737ab8c828d26e25ef155c0766feb1c05fd156",
+      "at": "2026-11-16T08:29:23Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:8142617ac08f55b0986d5164182ba56da6bd4b62",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "chore: include reviewed changelog in release notes",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/8142617ac08f55b0986d5164182ba56da6bd4b62",
+      "at": "2026-11-16T08:27:24Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:d8fba98dfe5d22d33c9e6c78dbf2d513b48ed807",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "chore: preserve deliberate SDK and type checker compatibility bounds",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/d8fba98dfe5d22d33c9e6c78dbf2d513b48ed807",
+      "at": "2026-11-16T08:26:48Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:64325e66f46ffe40e8d065ea2c6807291ea784db",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "chore(deps): update checkout action (#14)",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/64325e66f46ffe40e8d065ea2c6807291ea784db",
+      "at": "2026-11-16T08:26:00Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:808099943749f490d2a31dc67063d6db421f21eb",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "chore(deps): update artifact action (#13)",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/808099943749f490d2a31dc67063d6db421f21eb",
+      "at": "2026-11-16T08:26:00Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:3c02476983f972f7169348668b40971e01e9ce96",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "fix: quote PostgreSQL health command for Actions runner",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/3c02476983f972f7169348668b40971e01e9ce96",
+      "at": "2026-11-16T08:25:25Z"
+    },
+    {
+      "id": "event:20243410995",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Closed issue",
+      "title": "ImportError: cannot import name 'FastMCP' from 'mcp.server' with mcp 2.x — please pin mcp<2",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/issues/12",
+      "at": "2026-11-16T08:24:03Z"
+    },
+    {
+      "id": "event:20243410332",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Closed issue",
+      "title": "Add tool for sending campaign test email",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/issues/9",
+      "at": "2026-11-16T08:24:02Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:846f120a517b07d1f4638b96c92995b0551a2cc0",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "feat: prepare v0.2.0 with v7 compatibility and maintenance",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/846f120a517b07d1f4638b96c92995b0551a2cc0",
+      "at": "2026-11-16T08:23:42Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:886706b6f380050461d5cd8e0ebf375aaf48c99e",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(profiles): validate names and preserve connection identity",
+      "url": "https://github.com/oddship/wg-tui/commit/886706b6f380050461d5cd8e0ebf375aaf48c99e",
+      "at": "2026-11-16T08:04:47Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:c0692ee362fbfc8f13c54138af5c64a4a6b90d45",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(profiles): preserve saved data and block actions during switches",
+      "url": "https://github.com/oddship/wg-tui/commit/c0692ee362fbfc8f13c54138af5c64a4a6b90d45",
+      "at": "2026-11-16T07:59:11Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:ffb546903978698c8a49dbd8122a3714e81e9948",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "feat: merge expanded Listmonk API tools (#8)",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/ffb546903978698c8a49dbd8122a3714e81e9948",
+      "at": "2026-11-16T07:58:28Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:7b26ba59fcd3fe8bc108ba463c616b8898f357f9",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "feat: merge paginated mailing list search (#10)",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/7b26ba59fcd3fe8bc108ba463c616b8898f357f9",
+      "at": "2026-11-16T07:57:50Z"
+    },
+    {
+      "id": "commit:rhnvrm/listmonk-mcp:966911a30b0450c41d1246990954ba82cd52d9a4",
+      "repo": "rhnvrm/listmonk-mcp",
+      "kind": "Commit",
+      "title": "fix: merge transactional template subject support (#11)",
+      "url": "https://github.com/rhnvrm/listmonk-mcp/commit/966911a30b0450c41d1246990954ba82cd52d9a4",
+      "at": "2026-11-16T07:57:34Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:87a6dd39cf0613a0d5a726ab9effff6a93fe05ad",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "fix(release): bind publication provenance to the release commit",
+      "url": "https://github.com/oddship/oatbase/commit/87a6dd39cf0613a0d5a726ab9effff6a93fe05ad",
+      "at": "2026-11-16T07:42:54Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:fd35b4b62fb006e67ce5678fc4e50dba0b0b63ae",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(release): merge npm publishing workflow (#15)",
+      "url": "https://github.com/oddship/oatbase/commit/fd35b4b62fb006e67ce5678fc4e50dba0b0b63ae",
+      "at": "2026-11-16T07:39:55Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:5434745fcff7a7ee0411664f1d8d1ff56a7342e8",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "chore(release): build release packages without dependency caches",
+      "url": "https://github.com/oddship/oatbase/commit/5434745fcff7a7ee0411664f1d8d1ff56a7342e8",
+      "at": "2026-11-16T07:35:32Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:1b91f6136ca533c34952fc70851c3d3c23f975bb",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(release): publish npm packages through GitHub Actions",
+      "url": "https://github.com/oddship/oatbase/commit/1b91f6136ca533c34952fc70851c3d3c23f975bb",
+      "at": "2026-11-16T07:34:02Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:82f966baa74bca90576618da66847ffc50518576",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(ui): merge agent prompts and optional SVG icons (#14)",
+      "url": "https://github.com/oddship/oatbase/commit/82f966baa74bca90576618da66847ffc50518576",
+      "at": "2026-11-16T07:05:31Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:8b02a8291b957cb21a78cc3c133ecbde52375508",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "fix(prose): merge long-link layout fixes (#13)",
+      "url": "https://github.com/oddship/oatbase/commit/8b02a8291b957cb21a78cc3c133ecbde52375508",
+      "at": "2026-11-16T07:04:52Z"
+    },
+    {
+      "id": "commit:oddship/moat:a3dfc5a6eab69f2f39f559cd580d643dff373e28",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "refactor(docs): place the agent quickstart below the hero",
+      "url": "https://github.com/oddship/moat/commit/a3dfc5a6eab69f2f39f559cd580d643dff373e28",
+      "at": "2026-11-16T06:41:21Z"
+    },
+    {
+      "id": "commit:oddship/moat:212698acb6fca83fe823c5f8128ceb1574bccf27",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "chore(docs): pin verified Oatbase smoke contracts",
+      "url": "https://github.com/oddship/moat/commit/212698acb6fca83fe823c5f8128ceb1574bccf27",
+      "at": "2026-11-16T06:38:48Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:bf52baa2a9751322ffcfc553a195631ac997dad9",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "test(ui): update clipboard and catalog smoke contracts",
+      "url": "https://github.com/oddship/oatbase/commit/bf52baa2a9751322ffcfc553a195631ac997dad9",
+      "at": "2026-11-16T06:37:22Z"
+    },
+    {
+      "id": "commit:oddship/moat:480a15a2c99820888972dc533c98ac27053350c4",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat(docs): add a copyable Moat migration prompt",
+      "url": "https://github.com/oddship/moat/commit/480a15a2c99820888972dc533c98ac27053350c4",
+      "at": "2026-11-16T06:31:57Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:6c7340cfe9f95148d62fd7e18b99b58f5a9b6cda",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(ui): add agent prompt cards and optional SVG icons",
+      "url": "https://github.com/oddship/oatbase/commit/6c7340cfe9f95148d62fd7e18b99b58f5a9b6cda",
+      "at": "2026-11-16T06:30:54Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:25989d1aef866152b033c0b6af2ee12335b7bb3d",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "docs(agents): add reusable repository maintenance skill",
+      "url": "https://github.com/oddship/logchef-nix/commit/25989d1aef866152b033c0b6af2ee12335b7bb3d",
+      "at": "2026-11-16T06:05:05Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:935164bcfd83ac81f1c8262d578f59f3b8d9aff0",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "docs(agents): add reusable repository maintenance skill",
+      "url": "https://github.com/oddship/logchef-nix/commit/935164bcfd83ac81f1c8262d578f59f3b8d9aff0",
+      "at": "2026-11-16T05:57:32Z"
+    },
+    {
+      "id": "event:20230754648",
+      "repo": "oddship/logchef-nix",
+      "kind": "Published release",
+      "title": "Logchef v2.7.0: migration and compatibility notes",
+      "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.7.0",
+      "at": "2026-11-16T05:25:59Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:8c7bdedda590b74fe3f8dde28427adb7738a98d0",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "chore(logchef): release v2.7.0 with upgrade guidance",
+      "url": "https://github.com/oddship/logchef-nix/commit/8c7bdedda590b74fe3f8dde28427adb7738a98d0",
+      "at": "2026-11-16T05:18:18Z"
+    },
+    {
+      "id": "event:20230009367",
+      "repo": "oddship/logchef-nix",
+      "kind": "Published release",
+      "title": "Logchef v2.6.1",
+      "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.6.1",
+      "at": "2026-11-16T05:13:56Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:705a9729935024889f46c66fc3887bf6b32c2742",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "docs(upgrade): explain flake compatibility and v2.7.0 migrations",
+      "url": "https://github.com/oddship/logchef-nix/commit/705a9729935024889f46c66fc3887bf6b32c2742",
+      "at": "2026-11-16T05:00:34Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:e05909a658ffe4263b949a6da52cdc6d69256431",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "test(prose): measure inline link bounds across browsers",
+      "url": "https://github.com/oddship/oatbase/commit/e05909a658ffe4263b949a6da52cdc6d69256431",
+      "at": "2026-11-15T19:49:50Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:d9e90ffa6f00ff76e6d0c837f28e01c5e8bcbb74",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "fix(prose): contain long source links in reading layouts",
+      "url": "https://github.com/oddship/oatbase/commit/d9e90ffa6f00ff76e6d0c837f28e01c5e8bcbb74",
+      "at": "2026-11-15T18:15:44Z"
+    },
+    {
+      "id": "commit:oddship/moat:7f024a399bd850e8650af1ab38fb62d1d13d1e93",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat: open the mobile sidebar with a right swipe",
+      "url": "https://github.com/oddship/moat/commit/7f024a399bd850e8650af1ab38fb62d1d13d1e93",
+      "at": "2026-11-13T10:31:53Z"
+    },
+    {
+      "id": "commit:oddship/moat:b6de19f7224089e6202b9f730eb7d859670c9c84",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "fix: refine copy page controls into a compact split button",
+      "url": "https://github.com/oddship/moat/commit/b6de19f7224089e6202b9f730eb7d859670c9c84",
+      "at": "2026-11-13T09:22:29Z"
+    },
+    {
+      "id": "event:19986863671",
+      "repo": "oddship/wg-tui",
+      "kind": "Published release",
+      "title": "v0.0.7",
+      "url": "https://github.com/oddship/wg-tui/releases/tag/v0.0.7",
+      "at": "2026-11-13T06:47:58Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:86a6e45a6354b253bff696d74603c53f42038eaf",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "docs: prepare v0.0.7 release notes",
+      "url": "https://github.com/oddship/wg-tui/commit/86a6e45a6354b253bff696d74603c53f42038eaf",
+      "at": "2026-11-13T06:46:19Z"
+    },
+    {
+      "id": "commit:oddship/moat:9a1cd3909e7e01f37e2ac08ab8cc0090d41f5dc7",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat: add agent-friendly Markdown exports and page actions",
+      "url": "https://github.com/oddship/moat/commit/9a1cd3909e7e01f37e2ac08ab8cc0090d41f5dc7",
+      "at": "2026-11-13T06:38:25Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:81f2faba5213c416c7ecc837abc41abaa1b9ba1a",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "docs: update target browser guides and demo media",
+      "url": "https://github.com/oddship/wg-tui/commit/81f2faba5213c416c7ecc837abc41abaa1b9ba1a",
+      "at": "2026-11-13T06:37:10Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:c53694af8dc49f8a050a256504e98f99d8cb814d",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(cache): enforce maximum age and stale fallback policy",
+      "url": "https://github.com/oddship/wg-tui/commit/c53694af8dc49f8a050a256504e98f99d8cb814d",
+      "at": "2026-11-13T05:48:16Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:7abeb10202a3b7844502b167e7112b87e5ed8dec",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(ui): render expanded help within terminal bounds",
+      "url": "https://github.com/oddship/wg-tui/commit/7abeb10202a3b7844502b167e7112b87e5ed8dec",
+      "at": "2026-11-13T05:45:53Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:a296a7e90824d0f7d693f69082352f022b3db7d8",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "fix(ui): preserve target identity across refreshes",
+      "url": "https://github.com/oddship/wg-tui/commit/a296a7e90824d0f7d693f69082352f022b3db7d8",
+      "at": "2026-11-13T05:44:29Z"
+    },
+    {
+      "id": "commit:oddship/wg-tui:7c991ae37b7ef3a101547599990acb64bb3f4006",
+      "repo": "oddship/wg-tui",
+      "kind": "Commit",
+      "title": "feat(ui): add configurable target tables and readable details",
+      "url": "https://github.com/oddship/wg-tui/commit/7c991ae37b7ef3a101547599990acb64bb3f4006",
+      "at": "2026-11-13T05:37:43Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:7db04e45afc2488ebd6f9c313fa344509fdb9594",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "Merge pull request #12 from oddship/upstream-doot-mobile-patterns-and-integration-gu-thr_hgs8hhd5pa",
+      "url": "https://github.com/oddship/oatbase/commit/7db04e45afc2488ebd6f9c313fa344509fdb9594",
+      "at": "2026-11-12T05:36:48Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:69b2c3278d4cb5776b2e710ed3451787b3c7e2c5",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "fix(tooltip): preserve keyboard hints on focusable descendants",
+      "url": "https://github.com/oddship/oatbase/commit/69b2c3278d4cb5776b2e710ed3451787b3c7e2c5",
+      "at": "2026-11-12T05:32:51Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:312347695e613110e1f7e326f0c2982f0c845dd8",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "test(mobile): measure scroll overflow only on layout boxes",
+      "url": "https://github.com/oddship/oatbase/commit/312347695e613110e1f7e326f0c2982f0c845dd8",
+      "at": "2026-11-12T05:04:45Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:9a34884d09a22dc64e4e7a65edf1604ed97fea31",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "test(pages): inspect live asset links outside escaped examples",
+      "url": "https://github.com/oddship/oatbase/commit/9a34884d09a22dc64e4e7a65edf1604ed97fea31",
+      "at": "2026-11-12T05:03:00Z"
+    },
+    {
+      "id": "commit:oddship/oatbase:6c6d965be49520466eac6a306c451048b43fe5f6",
+      "repo": "oddship/oatbase",
+      "kind": "Commit",
+      "title": "feat(recipes): add compact product UI and React integration guidance",
+      "url": "https://github.com/oddship/oatbase/commit/6c6d965be49520466eac6a306c451048b43fe5f6",
+      "at": "2026-11-12T05:00:57Z"
+    },
+    {
+      "id": "commit:oddship/esgun:1586d12793d832dac624618937834882599433e6",
+      "repo": "oddship/esgun",
+      "kind": "Commit",
+      "title": "ci: test build and watch regressions with the race detector (#5)",
+      "url": "https://github.com/oddship/esgun/commit/1586d12793d832dac624618937834882599433e6",
+      "at": "2026-11-11T10:04:05Z"
+    },
     {
       "id": "event:19743374155",
       "repo": "zerodha/kite-mcp-server",
@@ -3005,7 +3635,7 @@
       "language": "Rust",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-10-27T13:17:24Z",
+      "pushed_at": "2026-11-16T14:29:02Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [
@@ -3040,7 +3670,7 @@
       "url": "https://github.com/rhnvrm/simples3",
       "description": "Simple no frills AWS S3 Golang Library using REST with V4 Signing (without AWS Go SDK)",
       "language": "Go",
-      "stars": 211,
+      "stars": 216,
       "archived": false,
       "pushed_at": "2026-10-22T11:43:43Z",
       "homepage": "",
@@ -3062,7 +3692,7 @@
       "language": "Go",
       "stars": 5,
       "archived": false,
-      "pushed_at": "2026-11-04T11:42:45Z",
+      "pushed_at": "2026-11-17T03:46:52Z",
       "homepage": "https://oddship.github.io/moat/",
       "owner": "oddship",
       "topics": []
@@ -3100,8 +3730,672 @@
   ],
   "days": [
     {
+      "date": "2026-11-23",
+      "items": [
+        {
+          "id": "event:20978485837",
+          "repo": "oddship/logchef-nix",
+          "kind": "Published release",
+          "title": "Logchef v2.8.2: downtime and migration notes",
+          "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.8.2",
+          "at": "2026-11-23T07:10:56Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:845f59bc5e8201b97e301c9f823ce20d57440333",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "chore(logchef): release v2.8.2 with native Linux validation",
+          "url": "https://github.com/oddship/logchef-nix/commit/845f59bc5e8201b97e301c9f823ce20d57440333",
+          "at": "2026-11-23T07:01:02Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:c87c0df46dd9862b809f13753faa9cd97993f6c7",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "ci(nix): validate native aarch64 release builds",
+          "url": "https://github.com/oddship/logchef-nix/commit/c87c0df46dd9862b809f13753faa9cd97993f6c7",
+          "at": "2026-11-23T06:52:19Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:5efbef2a102d6557e217105e7bab16aa9fc0ef91",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(updater): preserve versioned upgrade guidance",
+          "url": "https://github.com/oddship/logchef-nix/commit/5efbef2a102d6557e217105e7bab16aa9fc0ef91",
+          "at": "2026-11-23T05:07:05Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:fd74bbecd149bcb2ba73d53454f834254db86b29",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(updater): preserve versioned upgrade guidance",
+          "url": "https://github.com/oddship/logchef-nix/commit/fd74bbecd149bcb2ba73d53454f834254db86b29",
+          "at": "2026-11-23T04:59:58Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "items": [
+        {
+          "id": "event:20680302679",
+          "repo": "oddship/bb-plugins",
+          "kind": "Published release",
+          "title": "Dummie 0.7.0",
+          "url": "https://github.com/oddship/bb-plugins/releases/tag/dummie/v0.7.0",
+          "at": "2026-11-19T19:15:56Z"
+        },
+        {
+          "id": "event:20680301280",
+          "repo": "oddship/bb-plugins",
+          "kind": "Published release",
+          "title": "BB Top 0.1.2",
+          "url": "https://github.com/oddship/bb-plugins/releases/tag/top/v0.1.2",
+          "at": "2026-11-19T19:15:55Z"
+        },
+        {
+          "id": "event:20680301107",
+          "repo": "oddship/bb-plugins",
+          "kind": "Published release",
+          "title": "GitLab 0.2.1",
+          "url": "https://github.com/oddship/bb-plugins/releases/tag/oddship-gitlab/v0.2.1",
+          "at": "2026-11-19T19:15:55Z"
+        },
+        {
+          "id": "event:20680301078",
+          "repo": "oddship/bb-plugins",
+          "kind": "Published release",
+          "title": "px0 Review 0.1.2",
+          "url": "https://github.com/oddship/bb-plugins/releases/tag/px0-review/v0.1.2",
+          "at": "2026-11-19T19:15:55Z"
+        },
+        {
+          "id": "event:20680098281",
+          "repo": "rhnvrm/px0",
+          "kind": "Published release",
+          "title": "px0 0.1.20: BB embedding revision 3",
+          "url": "https://github.com/rhnvrm/px0/releases/tag/v0.1.20-bb.3",
+          "at": "2026-11-19T19:13:49Z"
+        },
+        {
+          "id": "commit:oddship/bb-plugins:4f24f612d0b8b2b2b64a6044893aa4fb0ccc92ec",
+          "repo": "oddship/bb-plugins",
+          "kind": "Commit",
+          "title": "feat(logchef): add log explorer with machine routing",
+          "url": "https://github.com/oddship/bb-plugins/commit/4f24f612d0b8b2b2b64a6044893aa4fb0ccc92ec",
+          "at": "2026-11-19T18:50:33Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "items": [
+        {
+          "id": "event:20611855610",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Published release",
+          "title": "v0.4.0-dev37",
+          "url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0-dev37",
+          "at": "2026-11-19T07:08:56Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "items": [
+        {
+          "id": "commit:oddship/moat:60469e38466965191d13468faa5fa3548cc18263",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "fix(docs): align controls and add deployment prompt choices (#5)",
+          "url": "https://github.com/oddship/moat/commit/60469e38466965191d13468faa5fa3548cc18263",
+          "at": "2026-11-17T03:46:08Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "items": [
+        {
+          "id": "commit:oddship/moat:8a74ac2837ae0d3aaf14462704ee8ca9382ef10d",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "fix(docs): align controls and add deployment prompt choices",
+          "url": "https://github.com/oddship/moat/commit/8a74ac2837ae0d3aaf14462704ee8ca9382ef10d",
+          "at": "2026-11-16T11:31:27Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:1046e44cf9dc5713bb947633c7926e9c0a403588",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "chore(release): prepare Oatbase 0.3.0",
+          "url": "https://github.com/oddship/oatbase/commit/1046e44cf9dc5713bb947633c7926e9c0a403588",
+          "at": "2026-11-16T10:57:15Z"
+        },
+        {
+          "id": "commit:oddship/moat:d18a5c413d26fd7e09657a8140cb2a0dc0371ec3",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat(ui): use a lightweight vendored Oatbase foundation (#3)",
+          "url": "https://github.com/oddship/moat/commit/d18a5c413d26fd7e09657a8140cb2a0dc0371ec3",
+          "at": "2026-11-16T10:51:25Z"
+        },
+        {
+          "id": "commit:oddship/moat:8eda8a325b04d30ab366852bf50914612ac8903c",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "refactor(ui): simplify embedded asset copying",
+          "url": "https://github.com/oddship/moat/commit/8eda8a325b04d30ab366852bf50914612ac8903c",
+          "at": "2026-11-16T10:50:34Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "docs: consolidate guides and archive the v1 specification",
+          "url": "https://github.com/oddship/wg-tui/commit/988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+          "at": "2026-11-16T09:42:13Z"
+        },
+        {
+          "id": "commit:oddship/moat:a9d7516e47f8208d961f092789664fa479f979b1",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "chore(ui): pin the merged Oatbase foundation",
+          "url": "https://github.com/oddship/moat/commit/a9d7516e47f8208d961f092789664fa479f979b1",
+          "at": "2026-11-16T09:27:13Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:b41384474ca58877b26dbb34eed5f99b4cbbb03f",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(foundation): add a lightweight Oat-inclusive entry point (#16)",
+          "url": "https://github.com/oddship/oatbase/commit/b41384474ca58877b26dbb34eed5f99b4cbbb03f",
+          "at": "2026-11-16T09:25:47Z"
+        },
+        {
+          "id": "commit:oddship/moat:1fd880a29db28161e93c7d04f1fa2004b5d6acb9",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "perf(ui): vendor the lightweight foundation with opt-in CDN loading",
+          "url": "https://github.com/oddship/moat/commit/1fd880a29db28161e93c7d04f1fa2004b5d6acb9",
+          "at": "2026-11-16T09:19:47Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:0cc1e9476ee45faffaf5ff3638eb37d70f97071a",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(docs): preserve reading time in overview media",
+          "url": "https://github.com/oddship/wg-tui/commit/0cc1e9476ee45faffaf5ff3638eb37d70f97071a",
+          "at": "2026-11-16T09:18:00Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:0e4b8945c97fec72e050a0ca5d8b6c5b0de38206",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "fix(build): declare foundation as a side-effect entry",
+          "url": "https://github.com/oddship/oatbase/commit/0e4b8945c97fec72e050a0ca5d8b6c5b0de38206",
+          "at": "2026-11-16T09:15:17Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:20bec9a9c9e79b63b1ffa57640abee66001fac07",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(foundation): add a lightweight Oat-inclusive entry point",
+          "url": "https://github.com/oddship/oatbase/commit/20bec9a9c9e79b63b1ffa57640abee66001fac07",
+          "at": "2026-11-16T09:14:50Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:ef5b6421e12445abb74888ebec1ac6a37f059959",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "feat: support multiple Warpgate profiles (#2)",
+          "url": "https://github.com/oddship/wg-tui/commit/ef5b6421e12445abb74888ebec1ac6a37f059959",
+          "at": "2026-11-16T08:53:07Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:53aa812df019de69beb9e7121c9963942dcaa55f",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "docs: prepare v0.0.8 release notes",
+          "url": "https://github.com/oddship/wg-tui/commit/53aa812df019de69beb9e7121c9963942dcaa55f",
+          "at": "2026-11-16T08:50:22Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:d60dc437c96876e10421d8c4f1aabf02aa70ff9d",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "docs: update profile guides and regenerate UI captures",
+          "url": "https://github.com/oddship/wg-tui/commit/d60dc437c96876e10421d8c4f1aabf02aa70ff9d",
+          "at": "2026-11-16T08:39:40Z"
+        },
+        {
+          "id": "commit:oddship/moat:37d473763c0f9772969d9e6e19abf25a4f4ddcdc",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "fix(ui): load prompt recipe and keep mobile navigation compact",
+          "url": "https://github.com/oddship/moat/commit/37d473763c0f9772969d9e6e19abf25a4f4ddcdc",
+          "at": "2026-11-16T08:30:50Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:d0689d459e8905b7b7a590f2c6d3b9be99b89ac9",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(ui): serialize config saves and support offline profile renames",
+          "url": "https://github.com/oddship/wg-tui/commit/d0689d459e8905b7b7a590f2c6d3b9be99b89ac9",
+          "at": "2026-11-16T08:30:21Z"
+        },
+        {
+          "id": "commit:oddship/moat:85737ab8c828d26e25ef155c0766feb1c05fd156",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat(ui): migrate the built-in layout to Oatbase",
+          "url": "https://github.com/oddship/moat/commit/85737ab8c828d26e25ef155c0766feb1c05fd156",
+          "at": "2026-11-16T08:29:23Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:8142617ac08f55b0986d5164182ba56da6bd4b62",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "chore: include reviewed changelog in release notes",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/8142617ac08f55b0986d5164182ba56da6bd4b62",
+          "at": "2026-11-16T08:27:24Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:d8fba98dfe5d22d33c9e6c78dbf2d513b48ed807",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "chore: preserve deliberate SDK and type checker compatibility bounds",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/d8fba98dfe5d22d33c9e6c78dbf2d513b48ed807",
+          "at": "2026-11-16T08:26:48Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:64325e66f46ffe40e8d065ea2c6807291ea784db",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "chore(deps): update checkout action (#14)",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/64325e66f46ffe40e8d065ea2c6807291ea784db",
+          "at": "2026-11-16T08:26:00Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:808099943749f490d2a31dc67063d6db421f21eb",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "chore(deps): update artifact action (#13)",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/808099943749f490d2a31dc67063d6db421f21eb",
+          "at": "2026-11-16T08:26:00Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:3c02476983f972f7169348668b40971e01e9ce96",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "fix: quote PostgreSQL health command for Actions runner",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/3c02476983f972f7169348668b40971e01e9ce96",
+          "at": "2026-11-16T08:25:25Z"
+        },
+        {
+          "id": "event:20243410995",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Closed issue",
+          "title": "ImportError: cannot import name 'FastMCP' from 'mcp.server' with mcp 2.x — please pin mcp<2",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/issues/12",
+          "at": "2026-11-16T08:24:03Z"
+        },
+        {
+          "id": "event:20243410332",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Closed issue",
+          "title": "Add tool for sending campaign test email",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/issues/9",
+          "at": "2026-11-16T08:24:02Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:846f120a517b07d1f4638b96c92995b0551a2cc0",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "feat: prepare v0.2.0 with v7 compatibility and maintenance",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/846f120a517b07d1f4638b96c92995b0551a2cc0",
+          "at": "2026-11-16T08:23:42Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:886706b6f380050461d5cd8e0ebf375aaf48c99e",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(profiles): validate names and preserve connection identity",
+          "url": "https://github.com/oddship/wg-tui/commit/886706b6f380050461d5cd8e0ebf375aaf48c99e",
+          "at": "2026-11-16T08:04:47Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:c0692ee362fbfc8f13c54138af5c64a4a6b90d45",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(profiles): preserve saved data and block actions during switches",
+          "url": "https://github.com/oddship/wg-tui/commit/c0692ee362fbfc8f13c54138af5c64a4a6b90d45",
+          "at": "2026-11-16T07:59:11Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:ffb546903978698c8a49dbd8122a3714e81e9948",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "feat: merge expanded Listmonk API tools (#8)",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/ffb546903978698c8a49dbd8122a3714e81e9948",
+          "at": "2026-11-16T07:58:28Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:7b26ba59fcd3fe8bc108ba463c616b8898f357f9",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "feat: merge paginated mailing list search (#10)",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/7b26ba59fcd3fe8bc108ba463c616b8898f357f9",
+          "at": "2026-11-16T07:57:50Z"
+        },
+        {
+          "id": "commit:rhnvrm/listmonk-mcp:966911a30b0450c41d1246990954ba82cd52d9a4",
+          "repo": "rhnvrm/listmonk-mcp",
+          "kind": "Commit",
+          "title": "fix: merge transactional template subject support (#11)",
+          "url": "https://github.com/rhnvrm/listmonk-mcp/commit/966911a30b0450c41d1246990954ba82cd52d9a4",
+          "at": "2026-11-16T07:57:34Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:87a6dd39cf0613a0d5a726ab9effff6a93fe05ad",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "fix(release): bind publication provenance to the release commit",
+          "url": "https://github.com/oddship/oatbase/commit/87a6dd39cf0613a0d5a726ab9effff6a93fe05ad",
+          "at": "2026-11-16T07:42:54Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:fd35b4b62fb006e67ce5678fc4e50dba0b0b63ae",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(release): merge npm publishing workflow (#15)",
+          "url": "https://github.com/oddship/oatbase/commit/fd35b4b62fb006e67ce5678fc4e50dba0b0b63ae",
+          "at": "2026-11-16T07:39:55Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:5434745fcff7a7ee0411664f1d8d1ff56a7342e8",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "chore(release): build release packages without dependency caches",
+          "url": "https://github.com/oddship/oatbase/commit/5434745fcff7a7ee0411664f1d8d1ff56a7342e8",
+          "at": "2026-11-16T07:35:32Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:1b91f6136ca533c34952fc70851c3d3c23f975bb",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(release): publish npm packages through GitHub Actions",
+          "url": "https://github.com/oddship/oatbase/commit/1b91f6136ca533c34952fc70851c3d3c23f975bb",
+          "at": "2026-11-16T07:34:02Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:82f966baa74bca90576618da66847ffc50518576",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(ui): merge agent prompts and optional SVG icons (#14)",
+          "url": "https://github.com/oddship/oatbase/commit/82f966baa74bca90576618da66847ffc50518576",
+          "at": "2026-11-16T07:05:31Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:8b02a8291b957cb21a78cc3c133ecbde52375508",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "fix(prose): merge long-link layout fixes (#13)",
+          "url": "https://github.com/oddship/oatbase/commit/8b02a8291b957cb21a78cc3c133ecbde52375508",
+          "at": "2026-11-16T07:04:52Z"
+        },
+        {
+          "id": "commit:oddship/moat:a3dfc5a6eab69f2f39f559cd580d643dff373e28",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "refactor(docs): place the agent quickstart below the hero",
+          "url": "https://github.com/oddship/moat/commit/a3dfc5a6eab69f2f39f559cd580d643dff373e28",
+          "at": "2026-11-16T06:41:21Z"
+        },
+        {
+          "id": "commit:oddship/moat:212698acb6fca83fe823c5f8128ceb1574bccf27",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "chore(docs): pin verified Oatbase smoke contracts",
+          "url": "https://github.com/oddship/moat/commit/212698acb6fca83fe823c5f8128ceb1574bccf27",
+          "at": "2026-11-16T06:38:48Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:bf52baa2a9751322ffcfc553a195631ac997dad9",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "test(ui): update clipboard and catalog smoke contracts",
+          "url": "https://github.com/oddship/oatbase/commit/bf52baa2a9751322ffcfc553a195631ac997dad9",
+          "at": "2026-11-16T06:37:22Z"
+        },
+        {
+          "id": "commit:oddship/moat:480a15a2c99820888972dc533c98ac27053350c4",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat(docs): add a copyable Moat migration prompt",
+          "url": "https://github.com/oddship/moat/commit/480a15a2c99820888972dc533c98ac27053350c4",
+          "at": "2026-11-16T06:31:57Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:6c7340cfe9f95148d62fd7e18b99b58f5a9b6cda",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(ui): add agent prompt cards and optional SVG icons",
+          "url": "https://github.com/oddship/oatbase/commit/6c7340cfe9f95148d62fd7e18b99b58f5a9b6cda",
+          "at": "2026-11-16T06:30:54Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:25989d1aef866152b033c0b6af2ee12335b7bb3d",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "docs(agents): add reusable repository maintenance skill",
+          "url": "https://github.com/oddship/logchef-nix/commit/25989d1aef866152b033c0b6af2ee12335b7bb3d",
+          "at": "2026-11-16T06:05:05Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:935164bcfd83ac81f1c8262d578f59f3b8d9aff0",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "docs(agents): add reusable repository maintenance skill",
+          "url": "https://github.com/oddship/logchef-nix/commit/935164bcfd83ac81f1c8262d578f59f3b8d9aff0",
+          "at": "2026-11-16T05:57:32Z"
+        },
+        {
+          "id": "event:20230754648",
+          "repo": "oddship/logchef-nix",
+          "kind": "Published release",
+          "title": "Logchef v2.7.0: migration and compatibility notes",
+          "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.7.0",
+          "at": "2026-11-16T05:25:59Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:8c7bdedda590b74fe3f8dde28427adb7738a98d0",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "chore(logchef): release v2.7.0 with upgrade guidance",
+          "url": "https://github.com/oddship/logchef-nix/commit/8c7bdedda590b74fe3f8dde28427adb7738a98d0",
+          "at": "2026-11-16T05:18:18Z"
+        },
+        {
+          "id": "event:20230009367",
+          "repo": "oddship/logchef-nix",
+          "kind": "Published release",
+          "title": "Logchef v2.6.1",
+          "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.6.1",
+          "at": "2026-11-16T05:13:56Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:705a9729935024889f46c66fc3887bf6b32c2742",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "docs(upgrade): explain flake compatibility and v2.7.0 migrations",
+          "url": "https://github.com/oddship/logchef-nix/commit/705a9729935024889f46c66fc3887bf6b32c2742",
+          "at": "2026-11-16T05:00:34Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:e05909a658ffe4263b949a6da52cdc6d69256431",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "test(prose): measure inline link bounds across browsers",
+          "url": "https://github.com/oddship/oatbase/commit/e05909a658ffe4263b949a6da52cdc6d69256431",
+          "at": "2026-11-15T19:49:50Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "items": [
+        {
+          "id": "commit:oddship/oatbase:d9e90ffa6f00ff76e6d0c837f28e01c5e8bcbb74",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "fix(prose): contain long source links in reading layouts",
+          "url": "https://github.com/oddship/oatbase/commit/d9e90ffa6f00ff76e6d0c837f28e01c5e8bcbb74",
+          "at": "2026-11-15T18:15:44Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "items": [
+        {
+          "id": "commit:oddship/moat:7f024a399bd850e8650af1ab38fb62d1d13d1e93",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat: open the mobile sidebar with a right swipe",
+          "url": "https://github.com/oddship/moat/commit/7f024a399bd850e8650af1ab38fb62d1d13d1e93",
+          "at": "2026-11-13T10:31:53Z"
+        },
+        {
+          "id": "commit:oddship/moat:b6de19f7224089e6202b9f730eb7d859670c9c84",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "fix: refine copy page controls into a compact split button",
+          "url": "https://github.com/oddship/moat/commit/b6de19f7224089e6202b9f730eb7d859670c9c84",
+          "at": "2026-11-13T09:22:29Z"
+        },
+        {
+          "id": "event:19986863671",
+          "repo": "oddship/wg-tui",
+          "kind": "Published release",
+          "title": "v0.0.7",
+          "url": "https://github.com/oddship/wg-tui/releases/tag/v0.0.7",
+          "at": "2026-11-13T06:47:58Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:86a6e45a6354b253bff696d74603c53f42038eaf",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "docs: prepare v0.0.7 release notes",
+          "url": "https://github.com/oddship/wg-tui/commit/86a6e45a6354b253bff696d74603c53f42038eaf",
+          "at": "2026-11-13T06:46:19Z"
+        },
+        {
+          "id": "commit:oddship/moat:9a1cd3909e7e01f37e2ac08ab8cc0090d41f5dc7",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat: add agent-friendly Markdown exports and page actions",
+          "url": "https://github.com/oddship/moat/commit/9a1cd3909e7e01f37e2ac08ab8cc0090d41f5dc7",
+          "at": "2026-11-13T06:38:25Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:81f2faba5213c416c7ecc837abc41abaa1b9ba1a",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "docs: update target browser guides and demo media",
+          "url": "https://github.com/oddship/wg-tui/commit/81f2faba5213c416c7ecc837abc41abaa1b9ba1a",
+          "at": "2026-11-13T06:37:10Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:c53694af8dc49f8a050a256504e98f99d8cb814d",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(cache): enforce maximum age and stale fallback policy",
+          "url": "https://github.com/oddship/wg-tui/commit/c53694af8dc49f8a050a256504e98f99d8cb814d",
+          "at": "2026-11-13T05:48:16Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:7abeb10202a3b7844502b167e7112b87e5ed8dec",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(ui): render expanded help within terminal bounds",
+          "url": "https://github.com/oddship/wg-tui/commit/7abeb10202a3b7844502b167e7112b87e5ed8dec",
+          "at": "2026-11-13T05:45:53Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:a296a7e90824d0f7d693f69082352f022b3db7d8",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "fix(ui): preserve target identity across refreshes",
+          "url": "https://github.com/oddship/wg-tui/commit/a296a7e90824d0f7d693f69082352f022b3db7d8",
+          "at": "2026-11-13T05:44:29Z"
+        },
+        {
+          "id": "commit:oddship/wg-tui:7c991ae37b7ef3a101547599990acb64bb3f4006",
+          "repo": "oddship/wg-tui",
+          "kind": "Commit",
+          "title": "feat(ui): add configurable target tables and readable details",
+          "url": "https://github.com/oddship/wg-tui/commit/7c991ae37b7ef3a101547599990acb64bb3f4006",
+          "at": "2026-11-13T05:37:43Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "items": [
+        {
+          "id": "commit:oddship/oatbase:7db04e45afc2488ebd6f9c313fa344509fdb9594",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "Merge pull request #12 from oddship/upstream-doot-mobile-patterns-and-integration-gu-thr_hgs8hhd5pa",
+          "url": "https://github.com/oddship/oatbase/commit/7db04e45afc2488ebd6f9c313fa344509fdb9594",
+          "at": "2026-11-12T05:36:48Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:69b2c3278d4cb5776b2e710ed3451787b3c7e2c5",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "fix(tooltip): preserve keyboard hints on focusable descendants",
+          "url": "https://github.com/oddship/oatbase/commit/69b2c3278d4cb5776b2e710ed3451787b3c7e2c5",
+          "at": "2026-11-12T05:32:51Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:312347695e613110e1f7e326f0c2982f0c845dd8",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "test(mobile): measure scroll overflow only on layout boxes",
+          "url": "https://github.com/oddship/oatbase/commit/312347695e613110e1f7e326f0c2982f0c845dd8",
+          "at": "2026-11-12T05:04:45Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:9a34884d09a22dc64e4e7a65edf1604ed97fea31",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "test(pages): inspect live asset links outside escaped examples",
+          "url": "https://github.com/oddship/oatbase/commit/9a34884d09a22dc64e4e7a65edf1604ed97fea31",
+          "at": "2026-11-12T05:03:00Z"
+        },
+        {
+          "id": "commit:oddship/oatbase:6c6d965be49520466eac6a306c451048b43fe5f6",
+          "repo": "oddship/oatbase",
+          "kind": "Commit",
+          "title": "feat(recipes): add compact product UI and React integration guidance",
+          "url": "https://github.com/oddship/oatbase/commit/6c6d965be49520466eac6a306c451048b43fe5f6",
+          "at": "2026-11-12T05:00:57Z"
+        }
+      ]
+    },
+    {
       "date": "2026-11-11",
       "items": [
+        {
+          "id": "commit:oddship/esgun:1586d12793d832dac624618937834882599433e6",
+          "repo": "oddship/esgun",
+          "kind": "Commit",
+          "title": "ci: test build and watch regressions with the race detector (#5)",
+          "url": "https://github.com/oddship/esgun/commit/1586d12793d832dac624618937834882599433e6",
+          "at": "2026-11-11T10:04:05Z"
+        },
         {
           "id": "event:19743374155",
           "repo": "zerodha/kite-mcp-server",
@@ -4558,93 +5852,47 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "esgun",
-      "full_name": "oddship/esgun",
-      "url": "https://github.com/oddship/esgun",
-      "description": "Source code and project notes on GitHub.",
-      "language": "Go",
-      "stars": 3,
-      "archived": false,
-      "pushed_at": "2026-11-10T18:17:40Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "event:19695475453",
-        "repo": "oddship/esgun",
-        "kind": "Published release",
-        "title": "esgun v0.1.0",
-        "url": "https://github.com/oddship/esgun/releases/tag/v0.1.0",
-        "at": "2026-11-10T18:19:17Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "doot",
-      "full_name": "oddship/doot",
-      "url": "https://github.com/oddship/doot",
-      "description": "A trusted, local-first emissary for your inbox",
-      "language": "TypeScript",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-11T04:55:34Z",
-      "homepage": "https://oddship.github.io/doot/",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "commit:oddship/doot:4ab6e9fc781e334c724a73425152ce9eba4fcee4",
-        "repo": "oddship/doot",
-        "kind": "Commit",
-        "title": "fix: resolve six audited UI state and accessibility defects",
-        "url": "https://github.com/oddship/doot/commit/4ab6e9fc781e334c724a73425152ce9eba4fcee4",
-        "at": "2026-11-10T17:35:22Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "bodhi",
-      "full_name": "rhnvrm/bodhi",
-      "url": "https://github.com/rhnvrm/bodhi",
-      "description": "A simple, minimal, personal website theme for Hugo. Demo: https://rhnvrm.github.io/bodhi/",
-      "language": "HTML",
-      "stars": 12,
-      "archived": false,
-      "pushed_at": "2026-11-10T06:03:34Z",
-      "homepage": "https://rhnvrm.github.io/bodhi/",
-      "owner": "rhnvrm",
-      "topics": [],
-      "latest": {
-        "id": "event:19635410518",
-        "repo": "rhnvrm/bodhi",
-        "kind": "Published release",
-        "title": "v0.2.1",
-        "url": "https://github.com/rhnvrm/bodhi/releases/tag/v0.2.1",
-        "at": "2026-11-10T06:03:35Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "nix-system",
-      "full_name": "oddship/nix-system",
-      "url": "https://github.com/oddship/nix-system",
-      "description": "Source code and project notes on GitHub.",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-05T08:54:05Z",
+      "pushed_at": "2026-11-26T15:27:20Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "event:20978485837",
+        "repo": "oddship/logchef-nix",
+        "kind": "Published release",
+        "title": "Logchef v2.8.2: downtime and migration notes",
+        "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.8.2",
+        "at": "2026-11-23T07:10:56Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "bb-plugins",
+      "full_name": "oddship/bb-plugins",
+      "url": "https://github.com/oddship/bb-plugins",
+      "description": "BB plugins maintained by Oddship",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-23T12:39:57Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/nix-system:c475c4bd33a7bb5265c0cac1000e021b640ce4aa",
-        "repo": "oddship/nix-system",
-        "kind": "Commit",
-        "title": "fix(bb): resolve agent CLIs and desktop icon",
-        "url": "https://github.com/oddship/nix-system/commit/c475c4bd33a7bb5265c0cac1000e021b640ce4aa",
-        "at": "2026-11-05T08:53:51Z"
+        "id": "event:20680302679",
+        "repo": "oddship/bb-plugins",
+        "kind": "Published release",
+        "title": "Dummie 0.7.0",
+        "url": "https://github.com/oddship/bb-plugins/releases/tag/dummie/v0.7.0",
+        "at": "2026-11-19T19:15:56Z"
       }
     },
     {
@@ -4657,40 +5905,90 @@
       "language": "Go",
       "stars": 5,
       "archived": false,
-      "pushed_at": "2026-11-04T11:42:45Z",
+      "pushed_at": "2026-11-17T03:46:52Z",
       "homepage": "https://oddship.github.io/moat/",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/moat:280318a7d537634f8a2754e0d1d7339eb485508e",
+        "id": "commit:oddship/moat:60469e38466965191d13468faa5fa3548cc18263",
         "repo": "oddship/moat",
         "kind": "Commit",
-        "title": "Merge pull request #2 from oddship/feat/version-navigation",
-        "url": "https://github.com/oddship/moat/commit/280318a7d537634f8a2754e0d1d7339eb485508e",
-        "at": "2026-11-04T11:39:29Z"
+        "title": "fix(docs): align controls and add deployment prompt choices (#5)",
+        "url": "https://github.com/oddship/moat/commit/60469e38466965191d13468faa5fa3548cc18263",
+        "at": "2026-11-17T03:46:08Z"
       }
     },
     {
       "private": false,
       "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Nix",
-      "stars": 0,
+      "name": "oatbase",
+      "full_name": "oddship/oatbase",
+      "url": "https://github.com/oddship/oatbase",
+      "description": "Advanced, semantic components for Oat UI",
+      "language": "JavaScript",
+      "stars": 2,
       "archived": false,
-      "pushed_at": "2026-10-30T18:24:11Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
+      "pushed_at": "2026-11-16T11:01:53Z",
+      "homepage": "https://oddship.github.io/oatbase/",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/logchef-nix:0abd2c79c728d7a59d5f271e35bdd06b22ac4ac1",
-        "repo": "oddship/logchef-nix",
+        "id": "commit:oddship/oatbase:1046e44cf9dc5713bb947633c7926e9c0a403588",
+        "repo": "oddship/oatbase",
         "kind": "Commit",
-        "title": "fix(logchef): update to v2.6.1 and isolate the shutdown test",
-        "url": "https://github.com/oddship/logchef-nix/commit/0abd2c79c728d7a59d5f271e35bdd06b22ac4ac1",
-        "at": "2026-10-30T18:24:11Z"
+        "title": "chore(release): prepare Oatbase 0.3.0",
+        "url": "https://github.com/oddship/oatbase/commit/1046e44cf9dc5713bb947633c7926e9c0a403588",
+        "at": "2026-11-16T10:57:15Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "wg-tui",
+      "full_name": "oddship/wg-tui",
+      "url": "https://github.com/oddship/wg-tui",
+      "description": "Warpgate target picker for the terminal.",
+      "language": "Go",
+      "stars": 8,
+      "archived": false,
+      "pushed_at": "2026-11-16T09:42:14Z",
+      "homepage": "https://oddship.github.io/wg-tui/",
+      "owner": "oddship",
+      "topics": [
+        "cli",
+        "tui",
+        "warpgate"
+      ],
+      "latest": {
+        "id": "commit:oddship/wg-tui:988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+        "repo": "oddship/wg-tui",
+        "kind": "Commit",
+        "title": "docs: consolidate guides and archive the v1 specification",
+        "url": "https://github.com/oddship/wg-tui/commit/988f50dcb9cfc46f7c9bf47221a497971ce4b464",
+        "at": "2026-11-16T09:42:13Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "listmonk-mcp",
+      "full_name": "rhnvrm/listmonk-mcp",
+      "url": "https://github.com/rhnvrm/listmonk-mcp",
+      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
+      "language": "Python",
+      "stars": 45,
+      "archived": false,
+      "pushed_at": "2026-11-16T08:28:45Z",
+      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
+      "owner": "rhnvrm",
+      "topics": [],
+      "latest": {
+        "id": "commit:rhnvrm/listmonk-mcp:8142617ac08f55b0986d5164182ba56da6bd4b62",
+        "repo": "rhnvrm/listmonk-mcp",
+        "kind": "Commit",
+        "title": "chore: include reviewed changelog in release notes",
+        "url": "https://github.com/rhnvrm/listmonk-mcp/commit/8142617ac08f55b0986d5164182ba56da6bd4b62",
+        "at": "2026-11-16T08:27:24Z"
       }
     }
   ]
