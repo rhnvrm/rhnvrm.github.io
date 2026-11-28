@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T10:48:08+00:00",
+  "updated_at": "2026-11-28T08:53:51+00:00",
   "event_gaps": [],
   "public_repositories": [
     "codingcoffee/wg-tui",
@@ -123,9 +123,24 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-11-27T03:39:48Z",
+      "pushed_at": "2026-11-28T01:17:24Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "doot",
+      "full_name": "oddship/doot",
+      "url": "https://github.com/oddship/doot",
+      "description": "A trusted, local-first emissary for your inbox",
+      "language": "TypeScript",
+      "stars": 1,
+      "archived": false,
+      "pushed_at": "2026-11-27T18:20:37Z",
+      "homepage": "https://oddship.github.io/doot/",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -138,7 +153,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-26T15:27:20Z",
+      "pushed_at": "2026-11-27T15:15:12Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
@@ -170,21 +185,6 @@
       "archived": false,
       "pushed_at": "2026-11-23T12:39:57Z",
       "homepage": "",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "doot",
-      "full_name": "oddship/doot",
-      "url": "https://github.com/oddship/doot",
-      "description": "A trusted, local-first emissary for your inbox",
-      "language": "TypeScript",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-19T20:29:40Z",
-      "homepage": "https://oddship.github.io/doot/",
       "owner": "oddship",
       "topics": []
     },
@@ -5859,7 +5859,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-26T15:27:20Z",
+      "pushed_at": "2026-11-27T15:15:12Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
