@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:50:18+00:00",
+  "updated_at": "2026-12-01T17:22:12+00:00",
   "event_gaps": [],
   "public_repositories": [
     "codingcoffee/wg-tui",
@@ -115,6 +115,21 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "listmonk-mcp",
+      "full_name": "rhnvrm/listmonk-mcp",
+      "url": "https://github.com/rhnvrm/listmonk-mcp",
+      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
+      "language": "Python",
+      "stars": 45,
+      "archived": false,
+      "pushed_at": "2026-12-01T11:40:18Z",
+      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
+      "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "exchange-circulars",
       "full_name": "rhnvrm/exchange-circulars",
       "url": "https://github.com/rhnvrm/exchange-circulars",
@@ -122,7 +137,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-11-30T02:32:50Z",
+      "pushed_at": "2026-12-01T07:02:51Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -130,15 +145,15 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "doot",
-      "full_name": "oddship/doot",
-      "url": "https://github.com/oddship/doot",
-      "description": "A trusted, local-first emissary for your inbox",
-      "language": "TypeScript",
-      "stars": 1,
+      "name": "oddship.net",
+      "full_name": "oddship/oddship.net",
+      "url": "https://github.com/oddship/oddship.net",
+      "description": "oddship.net website",
+      "language": "Python",
+      "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T19:57:50Z",
-      "homepage": "https://oddship.github.io/doot/",
+      "pushed_at": "2026-11-30T19:32:54Z",
+      "homepage": "https://oddship.net",
       "owner": "oddship",
       "topics": []
     },
@@ -152,7 +167,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T14:24:23Z",
+      "pushed_at": "2026-11-30T17:05:50Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
@@ -160,15 +175,37 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "oddship.net",
-      "full_name": "oddship/oddship.net",
-      "url": "https://github.com/oddship/oddship.net",
-      "description": "oddship.net website",
-      "language": "Python",
-      "stars": 0,
+      "name": "nixos-update-manager",
+      "full_name": "oddship/nixos-update-manager",
+      "url": "https://github.com/oddship/nixos-update-manager",
+      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
+      "language": "Rust",
+      "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-23T18:30:56Z",
-      "homepage": "https://oddship.net",
+      "pushed_at": "2026-11-30T14:29:51Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [
+        "flakes",
+        "gnome",
+        "gtk4",
+        "nix",
+        "nixos",
+        "rust"
+      ]
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "doot",
+      "full_name": "oddship/doot",
+      "url": "https://github.com/oddship/doot",
+      "description": "A trusted, local-first emissary for your inbox",
+      "language": "TypeScript",
+      "stars": 1,
+      "archived": false,
+      "pushed_at": "2026-11-29T19:57:50Z",
+      "homepage": "https://oddship.github.io/doot/",
       "owner": "oddship",
       "topics": []
     },
@@ -205,28 +242,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "nixos-update-manager",
-      "full_name": "oddship/nixos-update-manager",
-      "url": "https://github.com/oddship/nixos-update-manager",
-      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
-      "language": "Rust",
-      "stars": 2,
-      "archived": false,
-      "pushed_at": "2026-11-16T14:29:02Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": [
-        "flakes",
-        "gnome",
-        "gtk4",
-        "nix",
-        "nixos",
-        "rust"
-      ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "oatbase",
       "full_name": "oddship/oatbase",
       "url": "https://github.com/oddship/oatbase",
@@ -257,21 +272,6 @@
         "tui",
         "warpgate"
       ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "listmonk-mcp",
-      "full_name": "rhnvrm/listmonk-mcp",
-      "url": "https://github.com/rhnvrm/listmonk-mcp",
-      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
-      "language": "Python",
-      "stars": 45,
-      "archived": false,
-      "pushed_at": "2026-11-16T08:28:45Z",
-      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
-      "owner": "rhnvrm",
-      "topics": []
     },
     {
       "private": false,
@@ -1654,6 +1654,22 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:rhnvrm/exchange-circulars:fe8d861b28e5cdc89ee068fb5393e003e9979446",
+      "repo": "rhnvrm/exchange-circulars",
+      "kind": "Commit",
+      "title": "fix(ci): update circulars every 30 minutes",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/fe8d861b28e5cdc89ee068fb5393e003e9979446",
+      "at": "2026-12-01T07:02:32Z"
+    },
+    {
+      "id": "commit:rhnvrm/stock-market-circulars:fe8d861b28e5cdc89ee068fb5393e003e9979446",
+      "repo": "rhnvrm/stock-market-circulars",
+      "kind": "Commit",
+      "title": "fix(ci): update circulars every 30 minutes",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/fe8d861b28e5cdc89ee068fb5393e003e9979446",
+      "at": "2026-12-01T07:02:32Z"
+    },
     {
       "id": "event:20978485837",
       "repo": "oddship/logchef-nix",
@@ -3634,7 +3650,7 @@
       "language": "Rust",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-16T14:29:02Z",
+      "pushed_at": "2026-11-30T14:29:51Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [
@@ -3728,6 +3744,27 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "id": "commit:rhnvrm/exchange-circulars:fe8d861b28e5cdc89ee068fb5393e003e9979446",
+          "repo": "rhnvrm/exchange-circulars",
+          "kind": "Commit",
+          "title": "fix(ci): update circulars every 30 minutes",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/fe8d861b28e5cdc89ee068fb5393e003e9979446",
+          "at": "2026-12-01T07:02:32Z"
+        },
+        {
+          "id": "commit:rhnvrm/stock-market-circulars:fe8d861b28e5cdc89ee068fb5393e003e9979446",
+          "repo": "rhnvrm/stock-market-circulars",
+          "kind": "Commit",
+          "title": "fix(ci): update circulars every 30 minutes",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/fe8d861b28e5cdc89ee068fb5393e003e9979446",
+          "at": "2026-12-01T07:02:32Z"
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "items": [
@@ -5851,6 +5888,29 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "exchange-circulars",
+      "full_name": "rhnvrm/exchange-circulars",
+      "url": "https://github.com/rhnvrm/exchange-circulars",
+      "description": "Automated processing and publishing of regulatory circulars from NSE, BSE, and SEBI with AI-powered summaries",
+      "language": "Python",
+      "stars": 11,
+      "archived": false,
+      "pushed_at": "2026-12-01T07:02:51Z",
+      "homepage": "https://exchangecirculars.com/",
+      "owner": "rhnvrm",
+      "topics": [],
+      "latest": {
+        "id": "commit:rhnvrm/exchange-circulars:fe8d861b28e5cdc89ee068fb5393e003e9979446",
+        "repo": "rhnvrm/exchange-circulars",
+        "kind": "Commit",
+        "title": "fix(ci): update circulars every 30 minutes",
+        "url": "https://github.com/rhnvrm/exchange-circulars/commit/fe8d861b28e5cdc89ee068fb5393e003e9979446",
+        "at": "2026-12-01T07:02:32Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "logchef-nix",
       "full_name": "oddship/logchef-nix",
       "url": "https://github.com/oddship/logchef-nix",
@@ -5858,7 +5918,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T14:24:23Z",
+      "pushed_at": "2026-11-30T17:05:50Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
@@ -5965,29 +6025,6 @@
         "title": "docs: consolidate guides and archive the v1 specification",
         "url": "https://github.com/oddship/wg-tui/commit/988f50dcb9cfc46f7c9bf47221a497971ce4b464",
         "at": "2026-11-16T09:42:13Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "listmonk-mcp",
-      "full_name": "rhnvrm/listmonk-mcp",
-      "url": "https://github.com/rhnvrm/listmonk-mcp",
-      "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
-      "language": "Python",
-      "stars": 45,
-      "archived": false,
-      "pushed_at": "2026-11-16T08:28:45Z",
-      "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
-      "owner": "rhnvrm",
-      "topics": [],
-      "latest": {
-        "id": "commit:rhnvrm/listmonk-mcp:8142617ac08f55b0986d5164182ba56da6bd4b62",
-        "repo": "rhnvrm/listmonk-mcp",
-        "kind": "Commit",
-        "title": "chore: include reviewed changelog in release notes",
-        "url": "https://github.com/rhnvrm/listmonk-mcp/commit/8142617ac08f55b0986d5164182ba56da6bd4b62",
-        "at": "2026-11-16T08:27:24Z"
       }
     }
   ]
