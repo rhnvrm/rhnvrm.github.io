@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:42:31+00:00",
+  "updated_at": "2026-12-04T01:58:35+00:00",
   "event_gaps": [],
   "public_repositories": [
     "codingcoffee/wg-tui",
@@ -122,7 +122,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-02T20:19:32Z",
+      "pushed_at": "2026-12-03T23:38:11Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -137,7 +137,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-02T00:03:18Z",
+      "pushed_at": "2026-12-03T05:26:30Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
@@ -503,7 +503,7 @@
       "url": "https://github.com/rhnvrm/linkpage",
       "description": "LinkPage is a FOSS self-hosted alternative to link listing websites such as LinkTree and Campsite.bio",
       "language": "Go",
-      "stars": 142,
+      "stars": 143,
       "archived": false,
       "pushed_at": "2026-08-10T14:26:06Z",
       "homepage": "",
@@ -1654,6 +1654,38 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:rhnvrm/exchange-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
+      "repo": "rhnvrm/exchange-circulars",
+      "kind": "Commit",
+      "title": "ci: use ubuntu-latest runner for circular updates",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
+      "at": "2026-12-03T10:59:24Z"
+    },
+    {
+      "id": "commit:rhnvrm/stock-market-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
+      "repo": "rhnvrm/stock-market-circulars",
+      "kind": "Commit",
+      "title": "ci: use ubuntu-latest runner for circular updates",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
+      "at": "2026-12-03T10:59:24Z"
+    },
+    {
+      "id": "commit:rhnvrm/exchange-circulars:7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+      "repo": "rhnvrm/exchange-circulars",
+      "kind": "Commit",
+      "title": "perf(ci): index circular state and increase processing concurrency",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+      "at": "2026-12-03T09:30:39Z"
+    },
+    {
+      "id": "commit:rhnvrm/stock-market-circulars:7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+      "repo": "rhnvrm/stock-market-circulars",
+      "kind": "Commit",
+      "title": "perf(ci): index circular state and increase processing concurrency",
+      "url": "https://github.com/rhnvrm/exchange-circulars/commit/7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+      "at": "2026-12-03T09:30:39Z"
+    },
     {
       "id": "commit:rhnvrm/exchange-circulars:396af50e270fc7bd788e65c121e86b031bb1d7ea",
       "repo": "rhnvrm/exchange-circulars",
@@ -3808,6 +3840,43 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "commit:rhnvrm/exchange-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
+          "repo": "rhnvrm/exchange-circulars",
+          "kind": "Commit",
+          "title": "ci: use ubuntu-latest runner for circular updates",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
+          "at": "2026-12-03T10:59:24Z"
+        },
+        {
+          "id": "commit:rhnvrm/stock-market-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
+          "repo": "rhnvrm/stock-market-circulars",
+          "kind": "Commit",
+          "title": "ci: use ubuntu-latest runner for circular updates",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
+          "at": "2026-12-03T10:59:24Z"
+        },
+        {
+          "id": "commit:rhnvrm/exchange-circulars:7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+          "repo": "rhnvrm/exchange-circulars",
+          "kind": "Commit",
+          "title": "perf(ci): index circular state and increase processing concurrency",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+          "at": "2026-12-03T09:30:39Z"
+        },
+        {
+          "id": "commit:rhnvrm/stock-market-circulars:7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+          "repo": "rhnvrm/stock-market-circulars",
+          "kind": "Commit",
+          "title": "perf(ci): index circular state and increase processing concurrency",
+          "url": "https://github.com/rhnvrm/exchange-circulars/commit/7e45855f4e2976b8b1dfd4b5f3054c1c4240a5aa",
+          "at": "2026-12-03T09:30:39Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "items": [
@@ -6028,17 +6097,17 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-02T20:19:32Z",
+      "pushed_at": "2026-12-03T23:38:11Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
       "latest": {
-        "id": "commit:rhnvrm/exchange-circulars:396af50e270fc7bd788e65c121e86b031bb1d7ea",
+        "id": "commit:rhnvrm/exchange-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
         "repo": "rhnvrm/exchange-circulars",
         "kind": "Commit",
-        "title": "fix(ci): bypass failing Gitea cache integrations",
-        "url": "https://github.com/rhnvrm/exchange-circulars/commit/396af50e270fc7bd788e65c121e86b031bb1d7ea",
-        "at": "2026-12-02T17:59:25Z"
+        "title": "ci: use ubuntu-latest runner for circular updates",
+        "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
+        "at": "2026-12-03T10:59:24Z"
       }
     },
     {
@@ -6051,7 +6120,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-02T00:03:18Z",
+      "pushed_at": "2026-12-03T05:26:30Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
