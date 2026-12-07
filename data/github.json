@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:50:29+00:00",
+  "updated_at": "2026-12-07T09:47:46+00:00",
   "event_gaps": [],
   "public_repositories": [
     "codingcoffee/wg-tui",
@@ -13,6 +13,7 @@
     "oddship/gnome-quickshare",
     "oddship/logchef-nix",
     "oddship/moat",
+    "oddship/move-alarm-android",
     "oddship/nix-system",
     "oddship/nixos-update-manager",
     "oddship/oatbase",
@@ -122,7 +123,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-06T08:06:55Z",
+      "pushed_at": "2026-12-07T09:36:57Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -134,11 +135,41 @@
       "full_name": "oddship/logchef-nix",
       "url": "https://github.com/oddship/logchef-nix",
       "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Nix",
+      "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-05T14:31:43Z",
+      "pushed_at": "2026-12-07T08:40:59Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "move-alarm-android",
+      "full_name": "oddship/move-alarm-android",
+      "url": "https://github.com/oddship/move-alarm-android",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Java",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-06T15:53:26Z",
+      "homepage": "https://oddship.github.io/move-alarm-android/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "moat",
+      "full_name": "oddship/moat",
+      "url": "https://github.com/oddship/moat",
+      "description": "markdown + oat static site generator",
+      "language": "Go",
+      "stars": 5,
+      "archived": false,
+      "pushed_at": "2026-12-06T15:18:23Z",
+      "homepage": "https://oddship.github.io/moat/",
       "owner": "oddship",
       "topics": []
     },
@@ -221,21 +252,6 @@
       "archived": false,
       "pushed_at": "2026-11-23T12:39:57Z",
       "homepage": "",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "moat",
-      "full_name": "oddship/moat",
-      "url": "https://github.com/oddship/moat",
-      "description": "markdown + oat static site generator",
-      "language": "Go",
-      "stars": 5,
-      "archived": false,
-      "pushed_at": "2026-11-17T03:46:52Z",
-      "homepage": "https://oddship.github.io/moat/",
       "owner": "oddship",
       "topics": []
     },
@@ -1654,6 +1670,246 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/logchef-nix:5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(updater): preserve draft release updates (#18)",
+      "url": "https://github.com/oddship/logchef-nix/commit/5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+      "at": "2026-12-07T08:40:58Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:b549a764625f8b50ec1836e6f0d78405248b34ac",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(updater): preserve draft release updates",
+      "url": "https://github.com/oddship/logchef-nix/commit/b549a764625f8b50ec1836e6f0d78405248b34ac",
+      "at": "2026-12-07T08:33:40Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "Add a saved wide camera mode and front/rear camera switch",
+      "url": "https://github.com/oddship/move-alarm-android/commit/754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+      "at": "2026-12-06T15:50:28Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:93f4247b54170cf29b2e956d3f9e4c908f34b467",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "Simplify Move Alarm docs and refresh the demo",
+      "url": "https://github.com/oddship/move-alarm-android/commit/93f4247b54170cf29b2e956d3f9e4c908f34b467",
+      "at": "2026-12-06T15:45:04Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:67bd5b1e3b329cbd8278f0d3a8b11cb8590e6aa1",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "Redesign the alarm editor as an Oddship bottom sheet",
+      "url": "https://github.com/oddship/move-alarm-android/commit/67bd5b1e3b329cbd8278f0d3a8b11cb8590e6aa1",
+      "at": "2026-12-06T15:30:35Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:d238220b112674428dc8f154fa0f89ced78c6730",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "Add alarm details, vibration, phone tone, and weekday schedules",
+      "url": "https://github.com/oddship/move-alarm-android/commit/d238220b112674428dc8f154fa0f89ced78c6730",
+      "at": "2026-12-06T15:19:13Z"
+    },
+    {
+      "id": "commit:oddship/moat:b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "Enable social previews for Moat documentation",
+      "url": "https://github.com/oddship/moat/commit/b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+      "at": "2026-12-06T15:18:15Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:a0b8e30d27a6510331411b46799273a5cf1a4f2b",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "feat: guide users through their first alarm",
+      "url": "https://github.com/oddship/move-alarm-android/commit/a0b8e30d27a6510331411b46799273a5cf1a4f2b",
+      "at": "2026-12-06T15:07:06Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:54656e4928ea0939a953ba61edf111aeade29874",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: add social previews and direct hosted APK downloads",
+      "url": "https://github.com/oddship/move-alarm-android/commit/54656e4928ea0939a953ba61edf111aeade29874",
+      "at": "2026-12-06T14:58:56Z"
+    },
+    {
+      "id": "commit:oddship/moat:28fb296f8d8fb007548e6b62c95fbc28551ff942",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "feat: add Open Graph metadata for social previews",
+      "url": "https://github.com/oddship/moat/commit/28fb296f8d8fb007548e6b62c95fbc28551ff942",
+      "at": "2026-12-06T14:52:52Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:668e32c05f7783b6f27a9c051a11a60dec17b4ef",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: simplify the Android download call to action",
+      "url": "https://github.com/oddship/move-alarm-android/commit/668e32c05f7783b6f27a9c051a11a60dec17b4ef",
+      "at": "2026-12-06T14:45:45Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:3d90e2f6d8b8c3f9d9be5be94f1e61ee4bd1e43c",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: recommend the smaller APK on ARM64 Android",
+      "url": "https://github.com/oddship/move-alarm-android/commit/3d90e2f6d8b8c3f9d9be5be94f1e61ee4bd1e43c",
+      "at": "2026-12-06T14:41:28Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:b88589c95459df6247397f904bee3029bfc10ab9",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "feat: show background update progress and shrink APK downloads",
+      "url": "https://github.com/oddship/move-alarm-android/commit/b88589c95459df6247397f904bee3029bfc10ab9",
+      "at": "2026-12-06T14:36:17Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:c9655a4c6e7c8066acfb35294520ea8e114ac67a",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "chore: release Move Alarm v1.1.4",
+      "url": "https://github.com/oddship/move-alarm-android/commit/c9655a4c6e7c8066acfb35294520ea8e114ac67a",
+      "at": "2026-12-06T14:22:28Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:edf708a6d4d826b30eb3ba8f08a7f554cde452fb",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "feat: add practice illustrations and GitHub updates",
+      "url": "https://github.com/oddship/move-alarm-android/commit/edf708a6d4d826b30eb3ba8f08a7f554cde452fb",
+      "at": "2026-12-06T13:51:40Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:00b9ce12eb513ad29bbd9a81e1f371baa1764364",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: illustrate jumping jacks, push-ups and dance",
+      "url": "https://github.com/oddship/move-alarm-android/commit/00b9ce12eb513ad29bbd9a81e1f371baa1764364",
+      "at": "2026-12-06T13:41:39Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:cf12638f4e771ad93a0b1ef0f4b139e4e888b486",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: make Move Alarm easier to install and try",
+      "url": "https://github.com/oddship/move-alarm-android/commit/cf12638f4e771ad93a0b1ef0f4b139e4e888b486",
+      "at": "2026-12-06T13:34:03Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:9cac5c9553e2c7ec6dbae60156c7ee67030632c1",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: build Move Alarm docs with Moat v0.8.0",
+      "url": "https://github.com/oddship/move-alarm-android/commit/9cac5c9553e2c7ec6dbae60156c7ee67030632c1",
+      "at": "2026-12-06T13:17:42Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:ca43eef0d4c5156b92c4bac0f260a4fcdc463965",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "fix: link docs to the latest APK and harden Gradle CI",
+      "url": "https://github.com/oddship/move-alarm-android/commit/ca43eef0d4c5156b92c4bac0f260a4fcdc463965",
+      "at": "2026-12-06T13:16:01Z"
+    },
+    {
+      "id": "commit:oddship/moat:9d707e2edf913046c8bb3180a9c3d0cd97c1906b",
+      "repo": "oddship/moat",
+      "kind": "Commit",
+      "title": "ci: support cutting Moat releases from version branches",
+      "url": "https://github.com/oddship/moat/commit/9d707e2edf913046c8bb3180a9c3d0cd97c1906b",
+      "at": "2026-12-06T13:14:30Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:d775ba598297b9623f4afa5fd8eac2664a2f64a6",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "ci: publish Android releases from version branches",
+      "url": "https://github.com/oddship/move-alarm-android/commit/d775ba598297b9623f4afa5fd8eac2664a2f64a6",
+      "at": "2026-12-06T13:02:18Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:25b283b523f193b1218793bad341b9d566cd7e08",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "fix: keep hold progress accurate with animations disabled",
+      "url": "https://github.com/oddship/move-alarm-android/commit/25b283b523f193b1218793bad341b9d566cd7e08",
+      "at": "2026-12-06T12:57:36Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:b21f0b255926ff63adf4b9776eb39be46fd0ddb1",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "fix: require a deliberate emergency alarm stop",
+      "url": "https://github.com/oddship/move-alarm-android/commit/b21f0b255926ff63adf4b9776eb39be46fd0ddb1",
+      "at": "2026-12-06T12:51:00Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:90102f3f784d119cb605b80af6842a0452041d36",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "fix: redesign the alarm editor for narrow screens and large text",
+      "url": "https://github.com/oddship/move-alarm-android/commit/90102f3f784d119cb605b80af6842a0452041d36",
+      "at": "2026-12-06T12:40:48Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:415b3dd62c0d62f772e1d5084730afc6f9010660",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: add Move Alarm demo screenshots",
+      "url": "https://github.com/oddship/move-alarm-android/commit/415b3dd62c0d62f772e1d5084730afc6f9010660",
+      "at": "2026-12-06T12:29:54Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:674fe0b5ee1c5da1825b51dabe2a2fe3bfb0d275",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: add the Move Alarm Moat site",
+      "url": "https://github.com/oddship/move-alarm-android/commit/674fe0b5ee1c5da1825b51dabe2a2fe3bfb0d275",
+      "at": "2026-12-06T12:12:05Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:1bc8a5d8284a8aedad278642bb56e7c0ed822fec",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "ci: publish Android APKs from version tags",
+      "url": "https://github.com/oddship/move-alarm-android/commit/1bc8a5d8284a8aedad278642bb56e7c0ed822fec",
+      "at": "2026-12-06T12:08:31Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:6f017982ee5ffc3e96b79e7d093467f4a471718d",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "fix(ci): use the preinstalled Android SDK on Ubuntu 24.04",
+      "url": "https://github.com/oddship/move-alarm-android/commit/6f017982ee5ffc3e96b79e7d093467f4a471718d",
+      "at": "2026-12-06T12:00:45Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:c45eae492a659ed3c69f7626ac68ca3729934cd4",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "feat: add Move Alarm for Android",
+      "url": "https://github.com/oddship/move-alarm-android/commit/c45eae492a659ed3c69f7626ac68ca3729934cd4",
+      "at": "2026-12-06T11:59:27Z"
+    },
+    {
+      "id": "commit:oddship/move-alarm-android:5f09aca6fbb9a403af9a87e2949cd6406ae384cb",
+      "repo": "oddship/move-alarm-android",
+      "kind": "Commit",
+      "title": "docs: initialize Move Alarm repository",
+      "url": "https://github.com/oddship/move-alarm-android/commit/5f09aca6fbb9a403af9a87e2949cd6406ae384cb",
+      "at": "2026-12-06T11:55:22Z"
+    },
     {
       "id": "commit:rhnvrm/exchange-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
       "repo": "rhnvrm/exchange-circulars",
@@ -3803,7 +4059,7 @@
       "language": "Go",
       "stars": 5,
       "archived": false,
-      "pushed_at": "2026-11-17T03:46:52Z",
+      "pushed_at": "2026-12-06T15:18:23Z",
       "homepage": "https://oddship.github.io/moat/",
       "owner": "oddship",
       "topics": []
@@ -3840,6 +4096,256 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "id": "commit:oddship/logchef-nix:5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(updater): preserve draft release updates (#18)",
+          "url": "https://github.com/oddship/logchef-nix/commit/5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+          "at": "2026-12-07T08:40:58Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:b549a764625f8b50ec1836e6f0d78405248b34ac",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(updater): preserve draft release updates",
+          "url": "https://github.com/oddship/logchef-nix/commit/b549a764625f8b50ec1836e6f0d78405248b34ac",
+          "at": "2026-12-07T08:33:40Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "id": "commit:oddship/move-alarm-android:754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "Add a saved wide camera mode and front/rear camera switch",
+          "url": "https://github.com/oddship/move-alarm-android/commit/754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+          "at": "2026-12-06T15:50:28Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:93f4247b54170cf29b2e956d3f9e4c908f34b467",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "Simplify Move Alarm docs and refresh the demo",
+          "url": "https://github.com/oddship/move-alarm-android/commit/93f4247b54170cf29b2e956d3f9e4c908f34b467",
+          "at": "2026-12-06T15:45:04Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:67bd5b1e3b329cbd8278f0d3a8b11cb8590e6aa1",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "Redesign the alarm editor as an Oddship bottom sheet",
+          "url": "https://github.com/oddship/move-alarm-android/commit/67bd5b1e3b329cbd8278f0d3a8b11cb8590e6aa1",
+          "at": "2026-12-06T15:30:35Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:d238220b112674428dc8f154fa0f89ced78c6730",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "Add alarm details, vibration, phone tone, and weekday schedules",
+          "url": "https://github.com/oddship/move-alarm-android/commit/d238220b112674428dc8f154fa0f89ced78c6730",
+          "at": "2026-12-06T15:19:13Z"
+        },
+        {
+          "id": "commit:oddship/moat:b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "Enable social previews for Moat documentation",
+          "url": "https://github.com/oddship/moat/commit/b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+          "at": "2026-12-06T15:18:15Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:a0b8e30d27a6510331411b46799273a5cf1a4f2b",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "feat: guide users through their first alarm",
+          "url": "https://github.com/oddship/move-alarm-android/commit/a0b8e30d27a6510331411b46799273a5cf1a4f2b",
+          "at": "2026-12-06T15:07:06Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:54656e4928ea0939a953ba61edf111aeade29874",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: add social previews and direct hosted APK downloads",
+          "url": "https://github.com/oddship/move-alarm-android/commit/54656e4928ea0939a953ba61edf111aeade29874",
+          "at": "2026-12-06T14:58:56Z"
+        },
+        {
+          "id": "commit:oddship/moat:28fb296f8d8fb007548e6b62c95fbc28551ff942",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "feat: add Open Graph metadata for social previews",
+          "url": "https://github.com/oddship/moat/commit/28fb296f8d8fb007548e6b62c95fbc28551ff942",
+          "at": "2026-12-06T14:52:52Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:668e32c05f7783b6f27a9c051a11a60dec17b4ef",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: simplify the Android download call to action",
+          "url": "https://github.com/oddship/move-alarm-android/commit/668e32c05f7783b6f27a9c051a11a60dec17b4ef",
+          "at": "2026-12-06T14:45:45Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:3d90e2f6d8b8c3f9d9be5be94f1e61ee4bd1e43c",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: recommend the smaller APK on ARM64 Android",
+          "url": "https://github.com/oddship/move-alarm-android/commit/3d90e2f6d8b8c3f9d9be5be94f1e61ee4bd1e43c",
+          "at": "2026-12-06T14:41:28Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:b88589c95459df6247397f904bee3029bfc10ab9",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "feat: show background update progress and shrink APK downloads",
+          "url": "https://github.com/oddship/move-alarm-android/commit/b88589c95459df6247397f904bee3029bfc10ab9",
+          "at": "2026-12-06T14:36:17Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:c9655a4c6e7c8066acfb35294520ea8e114ac67a",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "chore: release Move Alarm v1.1.4",
+          "url": "https://github.com/oddship/move-alarm-android/commit/c9655a4c6e7c8066acfb35294520ea8e114ac67a",
+          "at": "2026-12-06T14:22:28Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:edf708a6d4d826b30eb3ba8f08a7f554cde452fb",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "feat: add practice illustrations and GitHub updates",
+          "url": "https://github.com/oddship/move-alarm-android/commit/edf708a6d4d826b30eb3ba8f08a7f554cde452fb",
+          "at": "2026-12-06T13:51:40Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:00b9ce12eb513ad29bbd9a81e1f371baa1764364",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: illustrate jumping jacks, push-ups and dance",
+          "url": "https://github.com/oddship/move-alarm-android/commit/00b9ce12eb513ad29bbd9a81e1f371baa1764364",
+          "at": "2026-12-06T13:41:39Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:cf12638f4e771ad93a0b1ef0f4b139e4e888b486",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: make Move Alarm easier to install and try",
+          "url": "https://github.com/oddship/move-alarm-android/commit/cf12638f4e771ad93a0b1ef0f4b139e4e888b486",
+          "at": "2026-12-06T13:34:03Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:9cac5c9553e2c7ec6dbae60156c7ee67030632c1",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: build Move Alarm docs with Moat v0.8.0",
+          "url": "https://github.com/oddship/move-alarm-android/commit/9cac5c9553e2c7ec6dbae60156c7ee67030632c1",
+          "at": "2026-12-06T13:17:42Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:ca43eef0d4c5156b92c4bac0f260a4fcdc463965",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "fix: link docs to the latest APK and harden Gradle CI",
+          "url": "https://github.com/oddship/move-alarm-android/commit/ca43eef0d4c5156b92c4bac0f260a4fcdc463965",
+          "at": "2026-12-06T13:16:01Z"
+        },
+        {
+          "id": "commit:oddship/moat:9d707e2edf913046c8bb3180a9c3d0cd97c1906b",
+          "repo": "oddship/moat",
+          "kind": "Commit",
+          "title": "ci: support cutting Moat releases from version branches",
+          "url": "https://github.com/oddship/moat/commit/9d707e2edf913046c8bb3180a9c3d0cd97c1906b",
+          "at": "2026-12-06T13:14:30Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:d775ba598297b9623f4afa5fd8eac2664a2f64a6",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "ci: publish Android releases from version branches",
+          "url": "https://github.com/oddship/move-alarm-android/commit/d775ba598297b9623f4afa5fd8eac2664a2f64a6",
+          "at": "2026-12-06T13:02:18Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:25b283b523f193b1218793bad341b9d566cd7e08",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "fix: keep hold progress accurate with animations disabled",
+          "url": "https://github.com/oddship/move-alarm-android/commit/25b283b523f193b1218793bad341b9d566cd7e08",
+          "at": "2026-12-06T12:57:36Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:b21f0b255926ff63adf4b9776eb39be46fd0ddb1",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "fix: require a deliberate emergency alarm stop",
+          "url": "https://github.com/oddship/move-alarm-android/commit/b21f0b255926ff63adf4b9776eb39be46fd0ddb1",
+          "at": "2026-12-06T12:51:00Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:90102f3f784d119cb605b80af6842a0452041d36",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "fix: redesign the alarm editor for narrow screens and large text",
+          "url": "https://github.com/oddship/move-alarm-android/commit/90102f3f784d119cb605b80af6842a0452041d36",
+          "at": "2026-12-06T12:40:48Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:415b3dd62c0d62f772e1d5084730afc6f9010660",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: add Move Alarm demo screenshots",
+          "url": "https://github.com/oddship/move-alarm-android/commit/415b3dd62c0d62f772e1d5084730afc6f9010660",
+          "at": "2026-12-06T12:29:54Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:674fe0b5ee1c5da1825b51dabe2a2fe3bfb0d275",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: add the Move Alarm Moat site",
+          "url": "https://github.com/oddship/move-alarm-android/commit/674fe0b5ee1c5da1825b51dabe2a2fe3bfb0d275",
+          "at": "2026-12-06T12:12:05Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:1bc8a5d8284a8aedad278642bb56e7c0ed822fec",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "ci: publish Android APKs from version tags",
+          "url": "https://github.com/oddship/move-alarm-android/commit/1bc8a5d8284a8aedad278642bb56e7c0ed822fec",
+          "at": "2026-12-06T12:08:31Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:6f017982ee5ffc3e96b79e7d093467f4a471718d",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "fix(ci): use the preinstalled Android SDK on Ubuntu 24.04",
+          "url": "https://github.com/oddship/move-alarm-android/commit/6f017982ee5ffc3e96b79e7d093467f4a471718d",
+          "at": "2026-12-06T12:00:45Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:c45eae492a659ed3c69f7626ac68ca3729934cd4",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "feat: add Move Alarm for Android",
+          "url": "https://github.com/oddship/move-alarm-android/commit/c45eae492a659ed3c69f7626ac68ca3729934cd4",
+          "at": "2026-12-06T11:59:27Z"
+        },
+        {
+          "id": "commit:oddship/move-alarm-android:5f09aca6fbb9a403af9a87e2949cd6406ae384cb",
+          "repo": "oddship/move-alarm-android",
+          "kind": "Commit",
+          "title": "docs: initialize Move Alarm repository",
+          "url": "https://github.com/oddship/move-alarm-android/commit/5f09aca6fbb9a403af9a87e2949cd6406ae384cb",
+          "at": "2026-12-06T11:55:22Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
@@ -6090,6 +6596,75 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-07T08:40:59Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/logchef-nix:5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+        "repo": "oddship/logchef-nix",
+        "kind": "Commit",
+        "title": "fix(updater): preserve draft release updates (#18)",
+        "url": "https://github.com/oddship/logchef-nix/commit/5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+        "at": "2026-12-07T08:40:58Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "move-alarm-android",
+      "full_name": "oddship/move-alarm-android",
+      "url": "https://github.com/oddship/move-alarm-android",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Java",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-06T15:53:26Z",
+      "homepage": "https://oddship.github.io/move-alarm-android/",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/move-alarm-android:754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+        "repo": "oddship/move-alarm-android",
+        "kind": "Commit",
+        "title": "Add a saved wide camera mode and front/rear camera switch",
+        "url": "https://github.com/oddship/move-alarm-android/commit/754346b35fe6afffa9fd3f89f8e68f7d8ff905b5",
+        "at": "2026-12-06T15:50:28Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "moat",
+      "full_name": "oddship/moat",
+      "url": "https://github.com/oddship/moat",
+      "description": "markdown + oat static site generator",
+      "language": "Go",
+      "stars": 5,
+      "archived": false,
+      "pushed_at": "2026-12-06T15:18:23Z",
+      "homepage": "https://oddship.github.io/moat/",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/moat:b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+        "repo": "oddship/moat",
+        "kind": "Commit",
+        "title": "Enable social previews for Moat documentation",
+        "url": "https://github.com/oddship/moat/commit/b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
+        "at": "2026-12-06T15:18:15Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "exchange-circulars",
       "full_name": "rhnvrm/exchange-circulars",
       "url": "https://github.com/rhnvrm/exchange-circulars",
@@ -6097,7 +6672,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-06T08:06:55Z",
+      "pushed_at": "2026-12-07T09:36:57Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
@@ -6108,29 +6683,6 @@
         "title": "ci: use ubuntu-latest runner for circular updates",
         "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
         "at": "2026-12-03T10:59:24Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Nix",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-05T14:31:43Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "event:20978485837",
-        "repo": "oddship/logchef-nix",
-        "kind": "Published release",
-        "title": "Logchef v2.8.2: downtime and migration notes",
-        "url": "https://github.com/oddship/logchef-nix/releases/tag/v2.8.2",
-        "at": "2026-11-23T07:10:56Z"
       }
     },
     {
@@ -6159,29 +6711,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "moat",
-      "full_name": "oddship/moat",
-      "url": "https://github.com/oddship/moat",
-      "description": "markdown + oat static site generator",
-      "language": "Go",
-      "stars": 5,
-      "archived": false,
-      "pushed_at": "2026-11-17T03:46:52Z",
-      "homepage": "https://oddship.github.io/moat/",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "commit:oddship/moat:60469e38466965191d13468faa5fa3548cc18263",
-        "repo": "oddship/moat",
-        "kind": "Commit",
-        "title": "fix(docs): align controls and add deployment prompt choices (#5)",
-        "url": "https://github.com/oddship/moat/commit/60469e38466965191d13468faa5fa3548cc18263",
-        "at": "2026-11-17T03:46:08Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "oatbase",
       "full_name": "oddship/oatbase",
       "url": "https://github.com/oddship/oatbase",
@@ -6200,33 +6729,6 @@
         "title": "chore(release): prepare Oatbase 0.3.0",
         "url": "https://github.com/oddship/oatbase/commit/1046e44cf9dc5713bb947633c7926e9c0a403588",
         "at": "2026-11-16T10:57:15Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "wg-tui",
-      "full_name": "oddship/wg-tui",
-      "url": "https://github.com/oddship/wg-tui",
-      "description": "Warpgate target picker for the terminal.",
-      "language": "Go",
-      "stars": 9,
-      "archived": false,
-      "pushed_at": "2026-11-16T09:42:14Z",
-      "homepage": "https://oddship.github.io/wg-tui/",
-      "owner": "oddship",
-      "topics": [
-        "cli",
-        "tui",
-        "warpgate"
-      ],
-      "latest": {
-        "id": "commit:oddship/wg-tui:988f50dcb9cfc46f7c9bf47221a497971ce4b464",
-        "repo": "oddship/wg-tui",
-        "kind": "Commit",
-        "title": "docs: consolidate guides and archive the v1 specification",
-        "url": "https://github.com/oddship/wg-tui/commit/988f50dcb9cfc46f7c9bf47221a497971ce4b464",
-        "at": "2026-11-16T09:42:13Z"
       }
     }
   ]
