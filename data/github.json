@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-07T09:47:46+00:00",
+  "updated_at": "2026-12-08T11:51:03+00:00",
   "event_gaps": [],
   "public_repositories": [
+    "TannerMidd/pi-pocket",
     "codingcoffee/wg-tui",
     "oddship/bb-plugins",
     "oddship/bosun",
@@ -123,9 +124,24 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-07T09:36:57Z",
+      "pushed_at": "2026-12-08T11:34:23Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "oddship.net",
+      "full_name": "oddship/oddship.net",
+      "url": "https://github.com/oddship/oddship.net",
+      "description": "oddship.net website",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-07T19:58:02Z",
+      "homepage": "https://oddship.net",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -191,27 +207,12 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "oddship.net",
-      "full_name": "oddship/oddship.net",
-      "url": "https://github.com/oddship/oddship.net",
-      "description": "oddship.net website",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T19:32:54Z",
-      "homepage": "https://oddship.net",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "nixos-update-manager",
       "full_name": "oddship/nixos-update-manager",
       "url": "https://github.com/oddship/nixos-update-manager",
       "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
       "language": "Rust",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "pushed_at": "2026-11-30T14:29:51Z",
       "homepage": "",
@@ -357,7 +358,7 @@
       "url": "https://github.com/rhnvrm/s3site",
       "description": "Static site server from S3 tar.gz archives + S3 file watcher",
       "language": "Go",
-      "stars": 8,
+      "stars": 9,
       "archived": false,
       "pushed_at": "2026-11-05T10:46:45Z",
       "homepage": "https://rhnvrm.github.io/s3site/",
@@ -387,7 +388,7 @@
       "url": "https://github.com/oddship/doordarshan-zola",
       "description": "Doordarshan is a Zola theme for a retro Indian terminal/notebook aesthetic.",
       "language": "HTML",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "pushed_at": "2026-10-30T04:51:17Z",
       "homepage": "",
@@ -424,7 +425,7 @@
       "url": "https://github.com/rhnvrm/simples3",
       "description": "Simple no frills AWS S3 Golang Library using REST with V4 Signing (without AWS Go SDK)",
       "language": "Go",
-      "stars": 216,
+      "stars": 217,
       "archived": false,
       "pushed_at": "2026-10-22T11:43:43Z",
       "homepage": "",
@@ -474,7 +475,7 @@
       "url": "https://github.com/oddship/fidget-toys-android",
       "description": "Fidget Toys is a small, free Android app for people who want a fidget spinner that feels good to use, not a game stuffed with ads, rewards, or noise.",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "archived": false,
       "pushed_at": "2026-09-10T09:46:59Z",
       "homepage": "https://oddship.github.io/fidget-toys-android/",
@@ -609,7 +610,7 @@
       "url": "https://github.com/rhnvrm/pi-mesh",
       "description": "Multi-agent coordination for Pi - presence, messaging, file reservations",
       "language": "TypeScript",
-      "stars": 72,
+      "stars": 73,
       "archived": false,
       "pushed_at": "2026-04-01T10:29:09Z",
       "homepage": "https://rhnvrm.github.io/pi-mesh/",
@@ -1670,6 +1671,14 @@
     }
   ],
   "activity": [
+    {
+      "id": "event:22663810057",
+      "repo": "TannerMidd/pi-pocket",
+      "kind": "Opened issue",
+      "title": "Artifact CSS blocked as mixed content behind a reverse proxy",
+      "url": "https://github.com/TannerMidd/pi-pocket/issues/535",
+      "at": "2026-12-08T09:38:42Z"
+    },
     {
       "id": "commit:oddship/logchef-nix:5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
       "repo": "oddship/logchef-nix",
@@ -4000,7 +4009,7 @@
       "url": "https://github.com/oddship/nixos-update-manager",
       "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
       "language": "Rust",
-      "stars": 2,
+      "stars": 3,
       "archived": false,
       "pushed_at": "2026-11-30T14:29:51Z",
       "homepage": "",
@@ -4022,7 +4031,7 @@
       "url": "https://github.com/oddship/fidget-toys-android",
       "description": "Fidget Toys is a small, free Android app for people who want a fidget spinner that feels good to use, not a game stuffed with ads, rewards, or noise.",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "archived": false,
       "pushed_at": "2026-09-10T09:46:59Z",
       "homepage": "https://oddship.github.io/fidget-toys-android/",
@@ -4037,7 +4046,7 @@
       "url": "https://github.com/rhnvrm/simples3",
       "description": "Simple no frills AWS S3 Golang Library using REST with V4 Signing (without AWS Go SDK)",
       "language": "Go",
-      "stars": 216,
+      "stars": 217,
       "archived": false,
       "pushed_at": "2026-10-22T11:43:43Z",
       "homepage": "",
@@ -4072,7 +4081,7 @@
       "url": "https://github.com/rhnvrm/pi-mesh",
       "description": "Multi-agent coordination for Pi - presence, messaging, file reservations",
       "language": "TypeScript",
-      "stars": 72,
+      "stars": 73,
       "archived": false,
       "pushed_at": "2026-04-01T10:29:09Z",
       "homepage": "https://rhnvrm.github.io/pi-mesh/",
@@ -4087,7 +4096,7 @@
       "url": "https://github.com/rhnvrm/s3site",
       "description": "Static site server from S3 tar.gz archives + S3 file watcher",
       "language": "Go",
-      "stars": 8,
+      "stars": 9,
       "archived": false,
       "pushed_at": "2026-11-05T10:46:45Z",
       "homepage": "https://rhnvrm.github.io/s3site/",
@@ -4096,6 +4105,19 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "id": "event:22663810057",
+          "repo": "TannerMidd/pi-pocket",
+          "kind": "Opened issue",
+          "title": "Artifact CSS blocked as mixed content behind a reverse proxy",
+          "url": "https://github.com/TannerMidd/pi-pocket/issues/535",
+          "at": "2026-12-08T09:38:42Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
@@ -6672,7 +6694,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-07T09:36:57Z",
+      "pushed_at": "2026-12-08T11:34:23Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
