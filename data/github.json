@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:51:03+00:00",
+  "updated_at": "2026-12-09T12:44:13+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -69,7 +69,6 @@
     "rhnvrm/koanf-test-version-retract",
     "rhnvrm/labeled-tweet-generator",
     "rhnvrm/linkpage",
-    "rhnvrm/listmonk",
     "rhnvrm/listmonk-mcp",
     "rhnvrm/lyric-api",
     "rhnvrm/lyric-api-go",
@@ -124,7 +123,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-08T11:34:23Z",
+      "pushed_at": "2026-12-09T12:05:45Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -6694,7 +6693,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-08T11:34:23Z",
+      "pushed_at": "2026-12-09T12:05:45Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
