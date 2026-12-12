@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:22:09+00:00",
+  "updated_at": "2026-12-12T15:34:33+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -116,6 +116,21 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "move-alarm-android",
+      "full_name": "oddship/move-alarm-android",
+      "url": "https://github.com/oddship/move-alarm-android",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Java",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-12T14:27:09Z",
+      "homepage": "https://oddship.github.io/move-alarm-android/",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "exchange-circulars",
       "full_name": "rhnvrm/exchange-circulars",
       "url": "https://github.com/rhnvrm/exchange-circulars",
@@ -123,7 +138,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-11T16:06:33Z",
+      "pushed_at": "2026-12-12T14:03:48Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -155,21 +170,6 @@
       "archived": false,
       "pushed_at": "2026-12-07T08:40:59Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "move-alarm-android",
-      "full_name": "oddship/move-alarm-android",
-      "url": "https://github.com/oddship/move-alarm-android",
-      "description": "Source code and project notes on GitHub.",
-      "language": "Java",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-06T15:53:26Z",
-      "homepage": "https://oddship.github.io/move-alarm-android/",
       "owner": "oddship",
       "topics": []
     },
@@ -6647,7 +6647,7 @@
       "language": "Java",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-06T15:53:26Z",
+      "pushed_at": "2026-12-12T14:27:09Z",
       "homepage": "https://oddship.github.io/move-alarm-android/",
       "owner": "oddship",
       "topics": [],
@@ -6693,7 +6693,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-11T16:06:33Z",
+      "pushed_at": "2026-12-12T14:03:48Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
