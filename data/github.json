@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-16T12:20:43+00:00",
+  "updated_at": "2026-12-17T07:14:31+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
-    "codingcoffee/wg-tui",
     "oddship/bb-plugins",
     "oddship/bosun",
     "oddship/doordarshan-zola",
@@ -122,7 +121,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-16T12:08:00Z",
+      "pushed_at": "2026-12-17T06:04:40Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -6692,7 +6691,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-16T12:08:00Z",
+      "pushed_at": "2026-12-17T06:04:40Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
