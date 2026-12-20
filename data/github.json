@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:09:32+00:00",
+  "updated_at": "2026-12-20T06:15:28+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -107,7 +107,6 @@
     "rhnvrm/workshop-tools",
     "rhnvrm/youtube-local",
     "rhnvrm/yt2embed",
-    "zerodha/gokiteconnect",
     "zerodha/kite-mcp-server"
   ],
   "projects": [
@@ -121,9 +120,24 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-18T19:36:13Z",
+      "pushed_at": "2026-12-20T05:05:56Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-19T13:08:45Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -153,21 +167,6 @@
       "archived": false,
       "pushed_at": "2026-12-12T16:29:45Z",
       "homepage": "https://oddship.github.io/move-alarm-android/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-07T08:40:59Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
     },
@@ -6622,7 +6621,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-07T08:40:59Z",
+      "pushed_at": "2026-12-19T13:08:45Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
@@ -6691,7 +6690,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-18T19:36:13Z",
+      "pushed_at": "2026-12-20T05:05:56Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
