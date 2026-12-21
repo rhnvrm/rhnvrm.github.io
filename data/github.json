@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:15:28+00:00",
+  "updated_at": "2026-12-21T07:14:12+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -120,7 +120,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-20T05:05:56Z",
+      "pushed_at": "2026-12-21T07:05:12Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -135,7 +135,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-19T13:08:45Z",
+      "pushed_at": "2026-12-21T03:45:11Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
@@ -1667,6 +1667,22 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/logchef-nix:b21d10d48e4725cf837a907f31df6de855dd1842",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(nix): provide source index for repository checks (#20)",
+      "url": "https://github.com/oddship/logchef-nix/commit/b21d10d48e4725cf837a907f31df6de855dd1842",
+      "at": "2026-12-21T03:40:09Z"
+    },
+    {
+      "id": "commit:oddship/logchef-nix:7ae1e706d6491982c941272c41aa449cf3f6593d",
+      "repo": "oddship/logchef-nix",
+      "kind": "Commit",
+      "title": "fix(nix): provide source index for repository checks",
+      "url": "https://github.com/oddship/logchef-nix/commit/7ae1e706d6491982c941272c41aa449cf3f6593d",
+      "at": "2026-12-21T03:32:40Z"
+    },
     {
       "id": "event:22663810057",
       "repo": "TannerMidd/pi-pocket",
@@ -4101,6 +4117,27 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "id": "commit:oddship/logchef-nix:b21d10d48e4725cf837a907f31df6de855dd1842",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(nix): provide source index for repository checks (#20)",
+          "url": "https://github.com/oddship/logchef-nix/commit/b21d10d48e4725cf837a907f31df6de855dd1842",
+          "at": "2026-12-21T03:40:09Z"
+        },
+        {
+          "id": "commit:oddship/logchef-nix:7ae1e706d6491982c941272c41aa449cf3f6593d",
+          "repo": "oddship/logchef-nix",
+          "kind": "Commit",
+          "title": "fix(nix): provide source index for repository checks",
+          "url": "https://github.com/oddship/logchef-nix/commit/7ae1e706d6491982c941272c41aa449cf3f6593d",
+          "at": "2026-12-21T03:32:40Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
@@ -6621,17 +6658,17 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-19T13:08:45Z",
+      "pushed_at": "2026-12-21T03:45:11Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/logchef-nix:5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
+        "id": "commit:oddship/logchef-nix:b21d10d48e4725cf837a907f31df6de855dd1842",
         "repo": "oddship/logchef-nix",
         "kind": "Commit",
-        "title": "fix(updater): preserve draft release updates (#18)",
-        "url": "https://github.com/oddship/logchef-nix/commit/5824aec0427b2ad5f8cc1598f37d96e48ec0a518",
-        "at": "2026-12-07T08:40:58Z"
+        "title": "fix(nix): provide source index for repository checks (#20)",
+        "url": "https://github.com/oddship/logchef-nix/commit/b21d10d48e4725cf837a907f31df6de855dd1842",
+        "at": "2026-12-21T03:40:09Z"
       }
     },
     {
@@ -6690,7 +6727,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-20T05:05:56Z",
+      "pushed_at": "2026-12-21T07:05:12Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
