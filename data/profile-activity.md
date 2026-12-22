@@ -1,7 +1,8 @@
-- 2026-12-21 · **oddship/logchef-nix** · Commit: [fix(nix): provide source index for repository checks (#20)](https://github.com/oddship/logchef-nix/commit/b21d10d48e4725cf837a907f31df6de855dd1842)
-- 2026-12-21 · **oddship/logchef-nix** · Commit: [fix(nix): provide source index for repository checks](https://github.com/oddship/logchef-nix/commit/7ae1e706d6491982c941272c41aa449cf3f6593d)
-- 2026-12-08 · **TannerMidd/pi-pocket** · Opened issue: [Artifact CSS blocked as mixed content behind a reverse proxy](https://github.com/TannerMidd/pi-pocket/issues/535)
-- 2026-12-07 · **oddship/logchef-nix** · Commit: [fix(updater): preserve draft release updates (#18)](https://github.com/oddship/logchef-nix/commit/5824aec0427b2ad5f8cc1598f37d96e48ec0a518)
-- 2026-12-07 · **oddship/logchef-nix** · Commit: [fix(updater): preserve draft release updates](https://github.com/oddship/logchef-nix/commit/b549a764625f8b50ec1836e6f0d78405248b34ac)
+- 2026-12-22 · **oddship/nix-system** · Commit: [chore(thinkpad): disable Tailscale and its GNOME extension](https://github.com/oddship/nix-system/commit/c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b)
+- 2026-12-22 · **oddship/nix-system** · Commit: [perf(thinkpad): limit Nix build concurrency and lower daemon priority](https://github.com/oddship/nix-system/commit/7e3aa658241239c58432919f0d74b10e31b045df)
+- 2026-12-22 · **oddship/nix-system** · Commit: [fix(flatpak): retry failed managed installs on the ThinkPad](https://github.com/oddship/nix-system/commit/96590c3c27965f97d064afb6df6edbef5956d331)
+- 2026-12-21 · **zerodha/kite-mcp-server** · Closed issue: [Hosted mcp.kite.trade: delete\_gtt\_order / modify\_gtt\_order return "parameter 'trigger\_id': is required" with a numeric id](https://github.com/zerodha/kite-mcp-server/issues/94)
+- 2026-12-21 · **zerodha/kite-mcp-server** · Closed issue: [Unable to get holdings, and unable to login again](https://github.com/zerodha/kite-mcp-server/issues/6)
+- 2026-12-21 · **zerodha/kite-mcp-server** · Closed issue: [Hosted MCP: login succeeds but session never binds — "Please log in first"](https://github.com/zerodha/kite-mcp-server/issues/82)
 
 [Full work log and projects →](https://rhnvrm.github.io/)

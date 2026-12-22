@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:14:12+00:00",
+  "updated_at": "2026-12-22T07:30:37+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -120,7 +120,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-21T07:05:12Z",
+      "pushed_at": "2026-12-22T06:36:22Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -128,15 +128,30 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Python",
+      "name": "nix-system",
+      "full_name": "oddship/nix-system",
+      "url": "https://github.com/oddship/nix-system",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-21T03:45:11Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
+      "pushed_at": "2026-12-21T22:18:36Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "bb-plugins",
+      "full_name": "oddship/bb-plugins",
+      "url": "https://github.com/oddship/bb-plugins",
+      "description": "BB plugins maintained by Oddship",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-21T21:24:12Z",
+      "homepage": "",
       "owner": "oddship",
       "topics": []
     },
@@ -150,8 +165,45 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-15T02:17:44Z",
+      "pushed_at": "2026-12-21T15:52:01Z",
       "homepage": "https://oddship.net",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "nixos-update-manager",
+      "full_name": "oddship/nixos-update-manager",
+      "url": "https://github.com/oddship/nixos-update-manager",
+      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
+      "language": "Rust",
+      "stars": 3,
+      "archived": false,
+      "pushed_at": "2026-12-21T14:26:10Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [
+        "flakes",
+        "gnome",
+        "gtk4",
+        "nix",
+        "nixos",
+        "rust"
+      ]
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-21T03:45:11Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
     },
@@ -203,28 +255,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "nixos-update-manager",
-      "full_name": "oddship/nixos-update-manager",
-      "url": "https://github.com/oddship/nixos-update-manager",
-      "description": "Native GNOME app for reviewing and applying updates to local NixOS flake repositories.",
-      "language": "Rust",
-      "stars": 3,
-      "archived": false,
-      "pushed_at": "2026-11-30T14:29:51Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": [
-        "flakes",
-        "gnome",
-        "gtk4",
-        "nix",
-        "nixos",
-        "rust"
-      ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "doot",
       "full_name": "oddship/doot",
       "url": "https://github.com/oddship/doot",
@@ -234,21 +264,6 @@
       "archived": false,
       "pushed_at": "2026-11-29T19:57:50Z",
       "homepage": "https://oddship.github.io/doot/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "bb-plugins",
-      "full_name": "oddship/bb-plugins",
-      "url": "https://github.com/oddship/bb-plugins",
-      "description": "BB plugins maintained by Oddship",
-      "language": "TypeScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-23T12:39:57Z",
-      "homepage": "",
       "owner": "oddship",
       "topics": []
     },
@@ -359,21 +374,6 @@
       "pushed_at": "2026-11-05T10:46:45Z",
       "homepage": "https://rhnvrm.github.io/s3site/",
       "owner": "rhnvrm",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "nix-system",
-      "full_name": "oddship/nix-system",
-      "url": "https://github.com/oddship/nix-system",
-      "description": "Source code and project notes on GitHub.",
-      "language": "Nix",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-05T08:54:05Z",
-      "homepage": "",
-      "owner": "oddship",
       "topics": []
     },
     {
@@ -1667,6 +1667,558 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/nix-system:c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "chore(thinkpad): disable Tailscale and its GNOME extension",
+      "url": "https://github.com/oddship/nix-system/commit/c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+      "at": "2026-12-21T22:18:26Z"
+    },
+    {
+      "id": "commit:oddship/nix-system:7e3aa658241239c58432919f0d74b10e31b045df",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "perf(thinkpad): limit Nix build concurrency and lower daemon priority",
+      "url": "https://github.com/oddship/nix-system/commit/7e3aa658241239c58432919f0d74b10e31b045df",
+      "at": "2026-12-21T22:18:26Z"
+    },
+    {
+      "id": "commit:oddship/nix-system:96590c3c27965f97d064afb6df6edbef5956d331",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "fix(flatpak): retry failed managed installs on the ThinkPad",
+      "url": "https://github.com/oddship/nix-system/commit/96590c3c27965f97d064afb6df6edbef5956d331",
+      "at": "2026-12-21T22:18:26Z"
+    },
+    {
+      "id": "commit:oddship/nix-system:869de929f017c3ee4a5e29b63ad87ef866a6fb4c",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "feat(desktop): replace the Spotify Flatpak with Soloist",
+      "url": "https://github.com/oddship/nix-system/commit/869de929f017c3ee4a5e29b63ad87ef866a6fb4c",
+      "at": "2026-12-21T22:18:26Z"
+    },
+    {
+      "id": "commit:oddship/nix-system:766d1093eb736aa6800970e2e2f7b6583c719d37",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "chore(system): update flake inputs",
+      "url": "https://github.com/oddship/nix-system/commit/766d1093eb736aa6800970e2e2f7b6583c719d37",
+      "at": "2026-12-21T22:05:22Z"
+    },
+    {
+      "id": "event:24311223585",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Holdings/trades data has no purchase date, blocking LTCG/STCG classification",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/91",
+      "at": "2026-12-21T21:24:18Z"
+    },
+    {
+      "id": "event:24311214980",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Tool for historical transactions",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/71",
+      "at": "2026-12-21T21:24:14Z"
+    },
+    {
+      "id": "commit:oddship/bb-plugins:3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+      "repo": "oddship/bb-plugins",
+      "kind": "Commit",
+      "title": "feat(bureaucat): show tasks in saved views, cycles and modules",
+      "url": "https://github.com/oddship/bb-plugins/commit/3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+      "at": "2026-12-21T21:24:10Z"
+    },
+    {
+      "id": "event:24311206025",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Kite MCP does not have any tool for Watchlist edit option",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/65",
+      "at": "2026-12-21T21:24:09Z"
+    },
+    {
+      "id": "event:24311196528",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "add support to fetch baskets to run analysis",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/27",
+      "at": "2026-12-21T21:24:04Z"
+    },
+    {
+      "id": "event:24311188600",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Add support to get Mutual Fund Nav values - for mutual funds not held in portfolio, and on a specific date.",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/26",
+      "at": "2026-12-21T21:24:00Z"
+    },
+    {
+      "id": "event:24311180232",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "place_order fails: 'variety' required despite having DefaultString(\"regular\")",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/69",
+      "at": "2026-12-21T21:23:55Z"
+    },
+    {
+      "id": "event:24311125966",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Support trailing stop-loss triggers in the GTT tool",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/116",
+      "at": "2026-12-21T21:23:26Z"
+    },
+    {
+      "id": "event:24311122628",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Run Kite Screener queries and manage saved screens",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/115",
+      "at": "2026-12-21T21:23:24Z"
+    },
+    {
+      "id": "event:24311119579",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Retrieve historical trades and acquisition dates for remaining holdings",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/114",
+      "at": "2026-12-21T21:23:23Z"
+    },
+    {
+      "id": "event:24311114680",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Manage Kite watchlists and their instruments through MCP",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/113",
+      "at": "2026-12-21T21:23:20Z"
+    },
+    {
+      "id": "event:24311110999",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "List saved Kite baskets and retrieve their contents for analysis",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/112",
+      "at": "2026-12-21T21:23:18Z"
+    },
+    {
+      "id": "event:24311107700",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Look up the latest and historical mutual fund NAV by ISIN",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/111",
+      "at": "2026-12-21T21:23:17Z"
+    },
+    {
+      "id": "event:24311103087",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Opened issue",
+      "title": "Align order and GTT validation, defaults and approval results",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/110",
+      "at": "2026-12-21T21:23:14Z"
+    },
+    {
+      "id": "commit:oddship/bb-plugins:54622aeaca3d9487ac1d1d5b7e3844a45e545794",
+      "repo": "oddship/bb-plugins",
+      "kind": "Commit",
+      "title": "feat(bureaucat): simplify task lists and render formatted wiki pages",
+      "url": "https://github.com/oddship/bb-plugins/commit/54622aeaca3d9487ac1d1d5b7e3844a45e545794",
+      "at": "2026-12-21T21:04:01Z"
+    },
+    {
+      "id": "commit:oddship/bb-plugins:1528597a69e5d046b575e41d8da743c94e34f0c4",
+      "repo": "oddship/bb-plugins",
+      "kind": "Commit",
+      "title": "feat(bureaucat): show inline comments in a responsive task view",
+      "url": "https://github.com/oddship/bb-plugins/commit/1528597a69e5d046b575e41d8da743c94e34f0c4",
+      "at": "2026-12-21T20:56:14Z"
+    },
+    {
+      "id": "event:24304479564",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "`get_holdings` returns incorrect `last_price` even after market close",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/79",
+      "at": "2026-12-21T20:22:54Z"
+    },
+    {
+      "id": "event:24303872941",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "This content is blocked. Contact the site owner to fix the issu",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/105",
+      "at": "2026-12-21T20:17:12Z"
+    },
+    {
+      "id": "event:24303659950",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Couldn’t register with Zerodha’s sign-in service. You can try again, or add an OAuth Client ID in the connector settings. If this persists, share this reference with support: “ofid_e442eb1c490a918f”",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/104",
+      "at": "2026-12-21T20:15:18Z"
+    },
+    {
+      "id": "event:24303656387",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Too many login attempts issue even for first time connecting on morning.",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/103",
+      "at": "2026-12-21T20:15:16Z"
+    },
+    {
+      "id": "event:24303271544",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Please add step by step instructions to setup Kite MCP server on VS Code(with enterprise Github Copilot version) in Mac OS",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/9",
+      "at": "2026-12-21T20:11:39Z"
+    },
+    {
+      "id": "event:24303130101",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Documentation for devs",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/1",
+      "at": "2026-12-21T20:10:21Z"
+    },
+    {
+      "id": "event:24302952719",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Hosted mcp.kite.trade: authorize succeeds but /callback returns \"error completing Kite session\"",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/100",
+      "at": "2026-12-21T20:08:51Z"
+    },
+    {
+      "id": "event:24302763067",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP server's callback endpoint is failing with a 500 error",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/41",
+      "at": "2026-12-21T20:07:03Z"
+    },
+    {
+      "id": "commit:oddship/bb-plugins:8ae5c4a21223bf4176d357333aa78b21ef829237",
+      "repo": "oddship/bb-plugins",
+      "kind": "Commit",
+      "title": "feat(bureaucat): open tasks from chat in the thread side panel",
+      "url": "https://github.com/oddship/bb-plugins/commit/8ae5c4a21223bf4176d357333aa78b21ef829237",
+      "at": "2026-12-21T20:06:26Z"
+    },
+    {
+      "id": "event:24302575703",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Unable to connect to MCP server",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/67",
+      "at": "2026-12-21T20:05:16Z"
+    },
+    {
+      "id": "event:24302374068",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Google CLI and MCP",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/36",
+      "at": "2026-12-21T20:03:23Z"
+    },
+    {
+      "id": "event:24302368349",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Kite MCP in claude hanging due to session token Expiry as Claude is unable to detect",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/52",
+      "at": "2026-12-21T20:03:19Z"
+    },
+    {
+      "id": "event:24302167382",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Kite API is not recognizing the authentication session",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/43",
+      "at": "2026-12-21T20:01:27Z"
+    },
+    {
+      "id": "event:24301650864",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Bug: Go server on macOS closes connection (Connection reset by peer) on initial HTTP request without logging an error",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/44",
+      "at": "2026-12-21T19:56:44Z"
+    },
+    {
+      "id": "event:24301532211",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Not able to connect to claude desktop.",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/50",
+      "at": "2026-12-21T19:55:39Z"
+    },
+    {
+      "id": "event:24301530647",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Kite MCP Server - Tool Calls Hanging/Timing Out After Authentication",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/51",
+      "at": "2026-12-21T19:55:39Z"
+    },
+    {
+      "id": "event:24300799149",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP server not able to connect to KITE",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/12",
+      "at": "2026-12-21T19:48:42Z"
+    },
+    {
+      "id": "event:24300606941",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Simple logic to mcp server not working",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/89",
+      "at": "2026-12-21T19:46:55Z"
+    },
+    {
+      "id": "event:24300267074",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Invalid session ID error",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/31",
+      "at": "2026-12-21T19:43:47Z"
+    },
+    {
+      "id": "event:24300153573",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP asking to login again even after succesful login in LM Studio",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/58",
+      "at": "2026-12-21T19:42:45Z"
+    },
+    {
+      "id": "event:24299382010",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Unable to connect MCP server to Claude Desktop",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/63",
+      "at": "2026-12-21T19:35:27Z"
+    },
+    {
+      "id": "event:24299376317",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP Kite: Server disconnection error",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/2",
+      "at": "2026-12-21T19:35:23Z"
+    },
+    {
+      "id": "event:24298950623",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Error: MCP server could not be started (Vs Code)",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/39",
+      "at": "2026-12-21T19:31:24Z"
+    },
+    {
+      "id": "event:24298945889",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Add ChatGPT MCP support",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/54",
+      "at": "2026-12-21T19:31:21Z"
+    },
+    {
+      "id": "event:24298941127",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Issue: Kite MCP connector — login succeeds but session not recognized by subsequent tool calls",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/90",
+      "at": "2026-12-21T19:31:19Z"
+    },
+    {
+      "id": "event:24296170057",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Bug Report: Persistent Data Fetch Error After Successful Kite Login in Cursor Desktop",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/14",
+      "at": "2026-12-21T19:05:15Z"
+    },
+    {
+      "id": "event:24296084594",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP not working on VS Code",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/7",
+      "at": "2026-12-21T19:04:27Z"
+    },
+    {
+      "id": "event:24295996709",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Feature Request: Placing Alerts and Create watchlist",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/75",
+      "at": "2026-12-21T19:03:38Z"
+    },
+    {
+      "id": "event:24295855605",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "features non-availablity",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/59",
+      "at": "2026-12-21T19:02:21Z"
+    },
+    {
+      "id": "event:24295651425",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "MCP kite: Server disconnected",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/37",
+      "at": "2026-12-21T19:00:27Z"
+    },
+    {
+      "id": "event:24295525101",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Bug: from_date doesn't seem to work as intended.",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/45",
+      "at": "2026-12-21T18:59:16Z"
+    },
+    {
+      "id": "event:24281667855",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Hosted mcp.kite.trade: delete_gtt_order / modify_gtt_order return \"parameter 'trigger_id': is required\" with a numeric id",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/94",
+      "at": "2026-12-21T16:54:38Z"
+    },
+    {
+      "id": "event:24281661310",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Unable to get holdings, and unable to login again",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/6",
+      "at": "2026-12-21T16:54:36Z"
+    },
+    {
+      "id": "event:24281656916",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Hosted MCP: login succeeds but session never binds — \"Please log in first\"",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/82",
+      "at": "2026-12-21T16:54:35Z"
+    },
+    {
+      "id": "event:24281655413",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Claude session sync issue",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/84",
+      "at": "2026-12-21T16:54:34Z"
+    },
+    {
+      "id": "event:24281655005",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Couldnt stick the session on Claude desktop",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/81",
+      "at": "2026-12-21T16:54:34Z"
+    },
+    {
+      "id": "event:24281653482",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Feature Request: Add Logout Functionality to Kite API Tools",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/53",
+      "at": "2026-12-21T16:54:34Z"
+    },
+    {
+      "id": "event:24281650701",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Session not found after successful Kite login via hosted MCP server (mcp.kite.trade)",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/83",
+      "at": "2026-12-21T16:54:31Z"
+    },
+    {
+      "id": "event:24281646397",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "error completing Kite session",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/96",
+      "at": "2026-12-21T16:54:24Z"
+    },
+    {
+      "id": "event:24281640851",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Insted of sending tool result content in string format use structuredContent and outputSchema.",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/28",
+      "at": "2026-12-21T16:54:21Z"
+    },
+    {
+      "id": "event:24281637557",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Tool missing to place market orders such as limit CNC order",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/33",
+      "at": "2026-12-21T16:54:19Z"
+    },
+    {
+      "id": "event:24281633621",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "Remote MCP Oauth2.1",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/49",
+      "at": "2026-12-21T16:54:17Z"
+    },
+    {
+      "id": "event:24281629456",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "get_kite alerts",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/80",
+      "at": "2026-12-21T16:54:15Z"
+    },
+    {
+      "id": "event:24281609625",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Closed issue",
+      "title": "unable to connect to kite using mcp connection",
+      "url": "https://github.com/zerodha/kite-mcp-server/issues/95",
+      "at": "2026-12-21T16:54:05Z"
+    },
+    {
+      "id": "event:24280279751",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Published release",
+      "title": "v0.4.0",
+      "url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0",
+      "at": "2026-12-21T16:42:38Z"
+    },
+    {
+      "id": "commit:zerodha/kite-mcp-server:a9a2957ac424b79066753eff865da09b107d4ce2",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Commit",
+      "title": "chore: merge develop into master",
+      "url": "https://github.com/zerodha/kite-mcp-server/commit/a9a2957ac424b79066753eff865da09b107d4ce2",
+      "at": "2026-12-21T16:35:14Z"
+    },
+    {
+      "id": "commit:zerodha/kite-mcp-server:07688bb14d5a41b7ddcc428a8c7eba498a74946a",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Commit",
+      "title": "fix: require Go 1.26.12 for standard library security fixes",
+      "url": "https://github.com/zerodha/kite-mcp-server/commit/07688bb14d5a41b7ddcc428a8c7eba498a74946a",
+      "at": "2026-12-21T16:34:18Z"
+    },
+    {
+      "id": "commit:zerodha/kite-mcp-server:d50578ebfe0bf260c821d350ec1d5c7606fc26f2",
+      "repo": "zerodha/kite-mcp-server",
+      "kind": "Commit",
+      "title": "test: discard unused fixture after reopening approval storage",
+      "url": "https://github.com/zerodha/kite-mcp-server/commit/d50578ebfe0bf260c821d350ec1d5c7606fc26f2",
+      "at": "2026-12-21T16:32:12Z"
+    },
     {
       "id": "commit:oddship/logchef-nix:b21d10d48e4725cf837a907f31df6de855dd1842",
       "repo": "oddship/logchef-nix",
@@ -4023,7 +4575,7 @@
       "language": "Rust",
       "stars": 3,
       "archived": false,
-      "pushed_at": "2026-11-30T14:29:51Z",
+      "pushed_at": "2026-12-21T14:26:10Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [
@@ -4118,8 +4670,565 @@
   ],
   "days": [
     {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "commit:oddship/nix-system:c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "chore(thinkpad): disable Tailscale and its GNOME extension",
+          "url": "https://github.com/oddship/nix-system/commit/c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+          "at": "2026-12-21T22:18:26Z"
+        },
+        {
+          "id": "commit:oddship/nix-system:7e3aa658241239c58432919f0d74b10e31b045df",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "perf(thinkpad): limit Nix build concurrency and lower daemon priority",
+          "url": "https://github.com/oddship/nix-system/commit/7e3aa658241239c58432919f0d74b10e31b045df",
+          "at": "2026-12-21T22:18:26Z"
+        },
+        {
+          "id": "commit:oddship/nix-system:96590c3c27965f97d064afb6df6edbef5956d331",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "fix(flatpak): retry failed managed installs on the ThinkPad",
+          "url": "https://github.com/oddship/nix-system/commit/96590c3c27965f97d064afb6df6edbef5956d331",
+          "at": "2026-12-21T22:18:26Z"
+        },
+        {
+          "id": "commit:oddship/nix-system:869de929f017c3ee4a5e29b63ad87ef866a6fb4c",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "feat(desktop): replace the Spotify Flatpak with Soloist",
+          "url": "https://github.com/oddship/nix-system/commit/869de929f017c3ee4a5e29b63ad87ef866a6fb4c",
+          "at": "2026-12-21T22:18:26Z"
+        },
+        {
+          "id": "commit:oddship/nix-system:766d1093eb736aa6800970e2e2f7b6583c719d37",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "chore(system): update flake inputs",
+          "url": "https://github.com/oddship/nix-system/commit/766d1093eb736aa6800970e2e2f7b6583c719d37",
+          "at": "2026-12-21T22:05:22Z"
+        },
+        {
+          "id": "event:24311223585",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Holdings/trades data has no purchase date, blocking LTCG/STCG classification",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/91",
+          "at": "2026-12-21T21:24:18Z"
+        },
+        {
+          "id": "event:24311214980",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Tool for historical transactions",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/71",
+          "at": "2026-12-21T21:24:14Z"
+        },
+        {
+          "id": "commit:oddship/bb-plugins:3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+          "repo": "oddship/bb-plugins",
+          "kind": "Commit",
+          "title": "feat(bureaucat): show tasks in saved views, cycles and modules",
+          "url": "https://github.com/oddship/bb-plugins/commit/3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+          "at": "2026-12-21T21:24:10Z"
+        },
+        {
+          "id": "event:24311206025",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Kite MCP does not have any tool for Watchlist edit option",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/65",
+          "at": "2026-12-21T21:24:09Z"
+        },
+        {
+          "id": "event:24311196528",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "add support to fetch baskets to run analysis",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/27",
+          "at": "2026-12-21T21:24:04Z"
+        },
+        {
+          "id": "event:24311188600",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Add support to get Mutual Fund Nav values - for mutual funds not held in portfolio, and on a specific date.",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/26",
+          "at": "2026-12-21T21:24:00Z"
+        },
+        {
+          "id": "event:24311180232",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "place_order fails: 'variety' required despite having DefaultString(\"regular\")",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/69",
+          "at": "2026-12-21T21:23:55Z"
+        },
+        {
+          "id": "event:24311125966",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Support trailing stop-loss triggers in the GTT tool",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/116",
+          "at": "2026-12-21T21:23:26Z"
+        },
+        {
+          "id": "event:24311122628",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Run Kite Screener queries and manage saved screens",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/115",
+          "at": "2026-12-21T21:23:24Z"
+        },
+        {
+          "id": "event:24311119579",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Retrieve historical trades and acquisition dates for remaining holdings",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/114",
+          "at": "2026-12-21T21:23:23Z"
+        },
+        {
+          "id": "event:24311114680",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Manage Kite watchlists and their instruments through MCP",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/113",
+          "at": "2026-12-21T21:23:20Z"
+        },
+        {
+          "id": "event:24311110999",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "List saved Kite baskets and retrieve their contents for analysis",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/112",
+          "at": "2026-12-21T21:23:18Z"
+        },
+        {
+          "id": "event:24311107700",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Look up the latest and historical mutual fund NAV by ISIN",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/111",
+          "at": "2026-12-21T21:23:17Z"
+        },
+        {
+          "id": "event:24311103087",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Opened issue",
+          "title": "Align order and GTT validation, defaults and approval results",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/110",
+          "at": "2026-12-21T21:23:14Z"
+        },
+        {
+          "id": "commit:oddship/bb-plugins:54622aeaca3d9487ac1d1d5b7e3844a45e545794",
+          "repo": "oddship/bb-plugins",
+          "kind": "Commit",
+          "title": "feat(bureaucat): simplify task lists and render formatted wiki pages",
+          "url": "https://github.com/oddship/bb-plugins/commit/54622aeaca3d9487ac1d1d5b7e3844a45e545794",
+          "at": "2026-12-21T21:04:01Z"
+        },
+        {
+          "id": "commit:oddship/bb-plugins:1528597a69e5d046b575e41d8da743c94e34f0c4",
+          "repo": "oddship/bb-plugins",
+          "kind": "Commit",
+          "title": "feat(bureaucat): show inline comments in a responsive task view",
+          "url": "https://github.com/oddship/bb-plugins/commit/1528597a69e5d046b575e41d8da743c94e34f0c4",
+          "at": "2026-12-21T20:56:14Z"
+        },
+        {
+          "id": "event:24304479564",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "`get_holdings` returns incorrect `last_price` even after market close",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/79",
+          "at": "2026-12-21T20:22:54Z"
+        },
+        {
+          "id": "event:24303872941",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "This content is blocked. Contact the site owner to fix the issu",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/105",
+          "at": "2026-12-21T20:17:12Z"
+        },
+        {
+          "id": "event:24303659950",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Couldn’t register with Zerodha’s sign-in service. You can try again, or add an OAuth Client ID in the connector settings. If this persists, share this reference with support: “ofid_e442eb1c490a918f”",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/104",
+          "at": "2026-12-21T20:15:18Z"
+        },
+        {
+          "id": "event:24303656387",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Too many login attempts issue even for first time connecting on morning.",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/103",
+          "at": "2026-12-21T20:15:16Z"
+        },
+        {
+          "id": "event:24303271544",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Please add step by step instructions to setup Kite MCP server on VS Code(with enterprise Github Copilot version) in Mac OS",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/9",
+          "at": "2026-12-21T20:11:39Z"
+        },
+        {
+          "id": "event:24303130101",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Documentation for devs",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/1",
+          "at": "2026-12-21T20:10:21Z"
+        },
+        {
+          "id": "event:24302952719",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Hosted mcp.kite.trade: authorize succeeds but /callback returns \"error completing Kite session\"",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/100",
+          "at": "2026-12-21T20:08:51Z"
+        },
+        {
+          "id": "event:24302763067",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP server's callback endpoint is failing with a 500 error",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/41",
+          "at": "2026-12-21T20:07:03Z"
+        },
+        {
+          "id": "commit:oddship/bb-plugins:8ae5c4a21223bf4176d357333aa78b21ef829237",
+          "repo": "oddship/bb-plugins",
+          "kind": "Commit",
+          "title": "feat(bureaucat): open tasks from chat in the thread side panel",
+          "url": "https://github.com/oddship/bb-plugins/commit/8ae5c4a21223bf4176d357333aa78b21ef829237",
+          "at": "2026-12-21T20:06:26Z"
+        },
+        {
+          "id": "event:24302575703",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Unable to connect to MCP server",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/67",
+          "at": "2026-12-21T20:05:16Z"
+        },
+        {
+          "id": "event:24302374068",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Google CLI and MCP",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/36",
+          "at": "2026-12-21T20:03:23Z"
+        },
+        {
+          "id": "event:24302368349",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Kite MCP in claude hanging due to session token Expiry as Claude is unable to detect",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/52",
+          "at": "2026-12-21T20:03:19Z"
+        },
+        {
+          "id": "event:24302167382",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Kite API is not recognizing the authentication session",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/43",
+          "at": "2026-12-21T20:01:27Z"
+        },
+        {
+          "id": "event:24301650864",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Bug: Go server on macOS closes connection (Connection reset by peer) on initial HTTP request without logging an error",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/44",
+          "at": "2026-12-21T19:56:44Z"
+        },
+        {
+          "id": "event:24301532211",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Not able to connect to claude desktop.",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/50",
+          "at": "2026-12-21T19:55:39Z"
+        },
+        {
+          "id": "event:24301530647",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Kite MCP Server - Tool Calls Hanging/Timing Out After Authentication",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/51",
+          "at": "2026-12-21T19:55:39Z"
+        },
+        {
+          "id": "event:24300799149",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP server not able to connect to KITE",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/12",
+          "at": "2026-12-21T19:48:42Z"
+        },
+        {
+          "id": "event:24300606941",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Simple logic to mcp server not working",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/89",
+          "at": "2026-12-21T19:46:55Z"
+        },
+        {
+          "id": "event:24300267074",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Invalid session ID error",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/31",
+          "at": "2026-12-21T19:43:47Z"
+        },
+        {
+          "id": "event:24300153573",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP asking to login again even after succesful login in LM Studio",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/58",
+          "at": "2026-12-21T19:42:45Z"
+        },
+        {
+          "id": "event:24299382010",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Unable to connect MCP server to Claude Desktop",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/63",
+          "at": "2026-12-21T19:35:27Z"
+        },
+        {
+          "id": "event:24299376317",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP Kite: Server disconnection error",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/2",
+          "at": "2026-12-21T19:35:23Z"
+        },
+        {
+          "id": "event:24298950623",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Error: MCP server could not be started (Vs Code)",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/39",
+          "at": "2026-12-21T19:31:24Z"
+        },
+        {
+          "id": "event:24298945889",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Add ChatGPT MCP support",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/54",
+          "at": "2026-12-21T19:31:21Z"
+        },
+        {
+          "id": "event:24298941127",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Issue: Kite MCP connector — login succeeds but session not recognized by subsequent tool calls",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/90",
+          "at": "2026-12-21T19:31:19Z"
+        },
+        {
+          "id": "event:24296170057",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Bug Report: Persistent Data Fetch Error After Successful Kite Login in Cursor Desktop",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/14",
+          "at": "2026-12-21T19:05:15Z"
+        },
+        {
+          "id": "event:24296084594",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP not working on VS Code",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/7",
+          "at": "2026-12-21T19:04:27Z"
+        },
+        {
+          "id": "event:24295996709",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Feature Request: Placing Alerts and Create watchlist",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/75",
+          "at": "2026-12-21T19:03:38Z"
+        },
+        {
+          "id": "event:24295855605",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "features non-availablity",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/59",
+          "at": "2026-12-21T19:02:21Z"
+        },
+        {
+          "id": "event:24295651425",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "MCP kite: Server disconnected",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/37",
+          "at": "2026-12-21T19:00:27Z"
+        },
+        {
+          "id": "event:24295525101",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Bug: from_date doesn't seem to work as intended.",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/45",
+          "at": "2026-12-21T18:59:16Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "items": [
+        {
+          "id": "event:24281667855",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Hosted mcp.kite.trade: delete_gtt_order / modify_gtt_order return \"parameter 'trigger_id': is required\" with a numeric id",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/94",
+          "at": "2026-12-21T16:54:38Z"
+        },
+        {
+          "id": "event:24281661310",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Unable to get holdings, and unable to login again",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/6",
+          "at": "2026-12-21T16:54:36Z"
+        },
+        {
+          "id": "event:24281656916",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Hosted MCP: login succeeds but session never binds — \"Please log in first\"",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/82",
+          "at": "2026-12-21T16:54:35Z"
+        },
+        {
+          "id": "event:24281655413",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Claude session sync issue",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/84",
+          "at": "2026-12-21T16:54:34Z"
+        },
+        {
+          "id": "event:24281655005",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Couldnt stick the session on Claude desktop",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/81",
+          "at": "2026-12-21T16:54:34Z"
+        },
+        {
+          "id": "event:24281653482",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Feature Request: Add Logout Functionality to Kite API Tools",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/53",
+          "at": "2026-12-21T16:54:34Z"
+        },
+        {
+          "id": "event:24281650701",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Session not found after successful Kite login via hosted MCP server (mcp.kite.trade)",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/83",
+          "at": "2026-12-21T16:54:31Z"
+        },
+        {
+          "id": "event:24281646397",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "error completing Kite session",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/96",
+          "at": "2026-12-21T16:54:24Z"
+        },
+        {
+          "id": "event:24281640851",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Insted of sending tool result content in string format use structuredContent and outputSchema.",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/28",
+          "at": "2026-12-21T16:54:21Z"
+        },
+        {
+          "id": "event:24281637557",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Tool missing to place market orders such as limit CNC order",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/33",
+          "at": "2026-12-21T16:54:19Z"
+        },
+        {
+          "id": "event:24281633621",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "Remote MCP Oauth2.1",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/49",
+          "at": "2026-12-21T16:54:17Z"
+        },
+        {
+          "id": "event:24281629456",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "get_kite alerts",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/80",
+          "at": "2026-12-21T16:54:15Z"
+        },
+        {
+          "id": "event:24281609625",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Closed issue",
+          "title": "unable to connect to kite using mcp connection",
+          "url": "https://github.com/zerodha/kite-mcp-server/issues/95",
+          "at": "2026-12-21T16:54:05Z"
+        },
+        {
+          "id": "event:24280279751",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Published release",
+          "title": "v0.4.0",
+          "url": "https://github.com/zerodha/kite-mcp-server/releases/tag/v0.4.0",
+          "at": "2026-12-21T16:42:38Z"
+        },
+        {
+          "id": "commit:zerodha/kite-mcp-server:a9a2957ac424b79066753eff865da09b107d4ce2",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Commit",
+          "title": "chore: merge develop into master",
+          "url": "https://github.com/zerodha/kite-mcp-server/commit/a9a2957ac424b79066753eff865da09b107d4ce2",
+          "at": "2026-12-21T16:35:14Z"
+        },
+        {
+          "id": "commit:zerodha/kite-mcp-server:07688bb14d5a41b7ddcc428a8c7eba498a74946a",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Commit",
+          "title": "fix: require Go 1.26.12 for standard library security fixes",
+          "url": "https://github.com/zerodha/kite-mcp-server/commit/07688bb14d5a41b7ddcc428a8c7eba498a74946a",
+          "at": "2026-12-21T16:34:18Z"
+        },
+        {
+          "id": "commit:zerodha/kite-mcp-server:d50578ebfe0bf260c821d350ec1d5c7606fc26f2",
+          "repo": "zerodha/kite-mcp-server",
+          "kind": "Commit",
+          "title": "test: discard unused fixture after reopening approval storage",
+          "url": "https://github.com/zerodha/kite-mcp-server/commit/d50578ebfe0bf260c821d350ec1d5c7606fc26f2",
+          "at": "2026-12-21T16:32:12Z"
+        },
         {
           "id": "commit:oddship/logchef-nix:b21d10d48e4725cf837a907f31df6de855dd1842",
           "repo": "oddship/logchef-nix",
@@ -6651,6 +7760,52 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "nix-system",
+      "full_name": "oddship/nix-system",
+      "url": "https://github.com/oddship/nix-system",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Nix",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-21T22:18:36Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/nix-system:c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+        "repo": "oddship/nix-system",
+        "kind": "Commit",
+        "title": "chore(thinkpad): disable Tailscale and its GNOME extension",
+        "url": "https://github.com/oddship/nix-system/commit/c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+        "at": "2026-12-21T22:18:26Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "bb-plugins",
+      "full_name": "oddship/bb-plugins",
+      "url": "https://github.com/oddship/bb-plugins",
+      "description": "BB plugins maintained by Oddship",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-21T21:24:12Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/bb-plugins:3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+        "repo": "oddship/bb-plugins",
+        "kind": "Commit",
+        "title": "feat(bureaucat): show tasks in saved views, cycles and modules",
+        "url": "https://github.com/oddship/bb-plugins/commit/3b826d25b1a6cf893b4a05ccd89d4d1d1a4a49e3",
+        "at": "2026-12-21T21:24:10Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "logchef-nix",
       "full_name": "oddship/logchef-nix",
       "url": "https://github.com/oddship/logchef-nix",
@@ -6727,7 +7882,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-21T07:05:12Z",
+      "pushed_at": "2026-12-22T06:36:22Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
@@ -6738,52 +7893,6 @@
         "title": "ci: use ubuntu-latest runner for circular updates",
         "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
         "at": "2026-12-03T10:59:24Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "bb-plugins",
-      "full_name": "oddship/bb-plugins",
-      "url": "https://github.com/oddship/bb-plugins",
-      "description": "BB plugins maintained by Oddship",
-      "language": "TypeScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-23T12:39:57Z",
-      "homepage": "",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "event:20680302679",
-        "repo": "oddship/bb-plugins",
-        "kind": "Published release",
-        "title": "Dummie 0.7.0",
-        "url": "https://github.com/oddship/bb-plugins/releases/tag/dummie/v0.7.0",
-        "at": "2026-11-19T19:15:56Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "oatbase",
-      "full_name": "oddship/oatbase",
-      "url": "https://github.com/oddship/oatbase",
-      "description": "Advanced, semantic components for Oat UI",
-      "language": "JavaScript",
-      "stars": 3,
-      "archived": false,
-      "pushed_at": "2026-11-16T11:01:53Z",
-      "homepage": "https://oddship.github.io/oatbase/",
-      "owner": "oddship",
-      "topics": [],
-      "latest": {
-        "id": "commit:oddship/oatbase:1046e44cf9dc5713bb947633c7926e9c0a403588",
-        "repo": "oddship/oatbase",
-        "kind": "Commit",
-        "title": "chore(release): prepare Oatbase 0.3.0",
-        "url": "https://github.com/oddship/oatbase/commit/1046e44cf9dc5713bb947633c7926e9c0a403588",
-        "at": "2026-11-16T10:57:15Z"
       }
     }
   ]
