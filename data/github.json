@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:24:13+00:00",
+  "updated_at": "2026-12-25T07:38:56+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -18,6 +18,7 @@
     "oddship/nixos-update-manager",
     "oddship/oatbase",
     "oddship/oddship.net",
+    "oddship/pi-roam-plugins",
     "oddship/px0-nix-flake",
     "oddship/quartermaster",
     "oddship/reading-list",
@@ -64,6 +65,7 @@
     "rhnvrm/iot-hackerearth",
     "rhnvrm/jali-studio",
     "rhnvrm/java_learn",
+    "rhnvrm/kite-cli",
     "rhnvrm/kiteconnect.zig",
     "rhnvrm/koanf-test-version-retract",
     "rhnvrm/labeled-tweet-generator",
@@ -120,9 +122,24 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-24T01:48:02Z",
+      "pushed_at": "2026-12-25T05:05:33Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "pi-roam-plugins",
+      "full_name": "oddship/pi-roam-plugins",
+      "url": "https://github.com/oddship/pi-roam-plugins",
+      "description": "Reader, Scheduler and GenUI plugins for Pi Roam",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-24T21:54:19Z",
+      "homepage": "",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -135,7 +152,7 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-21T22:18:36Z",
+      "pushed_at": "2026-12-24T18:01:12Z",
       "homepage": "",
       "owner": "oddship",
       "topics": []
@@ -606,7 +623,7 @@
       "url": "https://github.com/rhnvrm/pi-mesh",
       "description": "Multi-agent coordination for Pi - presence, messaging, file reservations",
       "language": "TypeScript",
-      "stars": 73,
+      "stars": 74,
       "archived": false,
       "pushed_at": "2026-04-01T10:29:09Z",
       "homepage": "https://rhnvrm.github.io/pi-mesh/",
@@ -1667,6 +1684,14 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/nix-system:aab222a40b101c81a80125555e7eb40016539b86",
+      "repo": "oddship/nix-system",
+      "kind": "Commit",
+      "title": "feat(desktop): cache Cargo builds with Mr Boxington",
+      "url": "https://github.com/oddship/nix-system/commit/aab222a40b101c81a80125555e7eb40016539b86",
+      "at": "2026-12-24T18:01:10Z"
+    },
     {
       "id": "commit:oddship/nix-system:c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
       "repo": "oddship/nix-system",
@@ -4645,7 +4670,7 @@
       "url": "https://github.com/rhnvrm/pi-mesh",
       "description": "Multi-agent coordination for Pi - presence, messaging, file reservations",
       "language": "TypeScript",
-      "stars": 73,
+      "stars": 74,
       "archived": false,
       "pushed_at": "2026-04-01T10:29:09Z",
       "homepage": "https://rhnvrm.github.io/pi-mesh/",
@@ -4669,6 +4694,19 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "commit:oddship/nix-system:aab222a40b101c81a80125555e7eb40016539b86",
+          "repo": "oddship/nix-system",
+          "kind": "Commit",
+          "title": "feat(desktop): cache Cargo builds with Mr Boxington",
+          "url": "https://github.com/oddship/nix-system/commit/aab222a40b101c81a80125555e7eb40016539b86",
+          "at": "2026-12-24T18:01:10Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [
@@ -7767,17 +7805,17 @@
       "language": "Nix",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-21T22:18:36Z",
+      "pushed_at": "2026-12-24T18:01:12Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/nix-system:c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
+        "id": "commit:oddship/nix-system:aab222a40b101c81a80125555e7eb40016539b86",
         "repo": "oddship/nix-system",
         "kind": "Commit",
-        "title": "chore(thinkpad): disable Tailscale and its GNOME extension",
-        "url": "https://github.com/oddship/nix-system/commit/c20b5fa3e0d4ada0ba752ca6f79f74a9284d0d5b",
-        "at": "2026-12-21T22:18:26Z"
+        "title": "feat(desktop): cache Cargo builds with Mr Boxington",
+        "url": "https://github.com/oddship/nix-system/commit/aab222a40b101c81a80125555e7eb40016539b86",
+        "at": "2026-12-24T18:01:10Z"
       }
     },
     {
@@ -7882,7 +7920,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-24T01:48:02Z",
+      "pushed_at": "2026-12-25T05:05:33Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": [],
