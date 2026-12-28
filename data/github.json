@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:09:13+00:00",
+  "updated_at": "2026-12-28T08:03:29+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -123,7 +123,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-26T21:06:15Z",
+      "pushed_at": "2026-12-28T02:05:34Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -138,8 +138,23 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-26T04:01:32Z",
+      "pushed_at": "2026-12-28T00:34:19Z",
       "homepage": "",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "reading-list",
+      "full_name": "oddship/reading-list",
+      "url": "https://github.com/oddship/reading-list",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-27T16:04:23Z",
+      "homepage": "https://reading-list.oddship.net",
       "owner": "oddship",
       "topics": []
     },
@@ -263,7 +278,7 @@
       "url": "https://github.com/rhnvrm/listmonk-mcp",
       "description": "MCP (Model Context Protocol) server for Listmonk newsletter management",
       "language": "Python",
-      "stars": 46,
+      "stars": 47,
       "archived": false,
       "pushed_at": "2026-12-01T11:40:18Z",
       "homepage": "https://rhnvrm.github.io/listmonk-mcp/",
@@ -318,21 +333,6 @@
         "tui",
         "warpgate"
       ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "reading-list",
-      "full_name": "oddship/reading-list",
-      "url": "https://github.com/oddship/reading-list",
-      "description": "Source code and project notes on GitHub.",
-      "language": "HTML",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-15T19:50:11Z",
-      "homepage": "https://reading-list.oddship.net",
-      "owner": "oddship",
-      "topics": []
     },
     {
       "private": false,
@@ -1685,6 +1685,46 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "fix(connectors): report push failures by stage without leaking Git output",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/7acd148300a1fbafd88e46dcf715defedd79b5a4",
+      "at": "2026-12-28T00:33:50Z"
+    },
+    {
+      "id": "commit:oddship/pi-roam-plugins:e655bb9125b8eb078852cbf3e82b94dd09c1b359",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "feat(browser): add isolated Chromium browsing and keyboard-accessible tab navigation",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/e655bb9125b8eb078852cbf3e82b94dd09c1b359",
+      "at": "2026-12-28T00:32:39Z"
+    },
+    {
+      "id": "commit:oddship/pi-roam-plugins:9b14139aee3cf1dee2bec2205ea8aca42a196f1c",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "feat(ntfy): add notification destinations, inline approvals and session preferences",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/9b14139aee3cf1dee2bec2205ea8aca42a196f1c",
+      "at": "2026-12-27T16:05:47Z"
+    },
+    {
+      "id": "commit:oddship/pi-roam-plugins:8bc46d5fb875d40ce98ac8e89ea2598a172558f3",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "feat(connectors): unify approvals, track activity and bind grants to operation definitions",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/8bc46d5fb875d40ce98ac8e89ea2598a172558f3",
+      "at": "2026-12-27T15:57:18Z"
+    },
+    {
+      "id": "commit:oddship/pi-roam-plugins:688a457a7e6b438d38ff2572c300f3a2376aceaa",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "docs(connectors): guide agents through access changes, trust scope and verified pushes",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/688a457a7e6b438d38ff2572c300f3a2376aceaa",
+      "at": "2026-12-27T14:04:33Z"
+    },
     {
       "id": "commit:oddship/nix-system:aab222a40b101c81a80125555e7eb40016539b86",
       "repo": "oddship/nix-system",
@@ -4695,6 +4735,56 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "fix(connectors): report push failures by stage without leaking Git output",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/7acd148300a1fbafd88e46dcf715defedd79b5a4",
+          "at": "2026-12-28T00:33:50Z"
+        },
+        {
+          "id": "commit:oddship/pi-roam-plugins:e655bb9125b8eb078852cbf3e82b94dd09c1b359",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "feat(browser): add isolated Chromium browsing and keyboard-accessible tab navigation",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/e655bb9125b8eb078852cbf3e82b94dd09c1b359",
+          "at": "2026-12-28T00:32:39Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "commit:oddship/pi-roam-plugins:9b14139aee3cf1dee2bec2205ea8aca42a196f1c",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "feat(ntfy): add notification destinations, inline approvals and session preferences",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/9b14139aee3cf1dee2bec2205ea8aca42a196f1c",
+          "at": "2026-12-27T16:05:47Z"
+        },
+        {
+          "id": "commit:oddship/pi-roam-plugins:8bc46d5fb875d40ce98ac8e89ea2598a172558f3",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "feat(connectors): unify approvals, track activity and bind grants to operation definitions",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/8bc46d5fb875d40ce98ac8e89ea2598a172558f3",
+          "at": "2026-12-27T15:57:18Z"
+        },
+        {
+          "id": "commit:oddship/pi-roam-plugins:688a457a7e6b438d38ff2572c300f3a2376aceaa",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "docs(connectors): guide agents through access changes, trust scope and verified pushes",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/688a457a7e6b438d38ff2572c300f3a2376aceaa",
+          "at": "2026-12-27T14:04:33Z"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
@@ -7799,6 +7889,29 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "pi-roam-plugins",
+      "full_name": "oddship/pi-roam-plugins",
+      "url": "https://github.com/oddship/pi-roam-plugins",
+      "description": "Reader, Scheduler and GenUI plugins for Pi Roam",
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-28T00:34:19Z",
+      "homepage": "",
+      "owner": "oddship",
+      "topics": [],
+      "latest": {
+        "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
+        "repo": "oddship/pi-roam-plugins",
+        "kind": "Commit",
+        "title": "fix(connectors): report push failures by stage without leaking Git output",
+        "url": "https://github.com/oddship/pi-roam-plugins/commit/7acd148300a1fbafd88e46dcf715defedd79b5a4",
+        "at": "2026-12-28T00:33:50Z"
+      }
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "nix-system",
       "full_name": "oddship/nix-system",
       "url": "https://github.com/oddship/nix-system",
@@ -7909,29 +8022,6 @@
         "title": "Enable social previews for Moat documentation",
         "url": "https://github.com/oddship/moat/commit/b097f53f777964ecdb33c31ea8f9478f2fc2cd85",
         "at": "2026-12-06T15:18:15Z"
-      }
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "exchange-circulars",
-      "full_name": "rhnvrm/exchange-circulars",
-      "url": "https://github.com/rhnvrm/exchange-circulars",
-      "description": "Automated processing and publishing of regulatory circulars from NSE, BSE, and SEBI with AI-powered summaries",
-      "language": "Python",
-      "stars": 11,
-      "archived": false,
-      "pushed_at": "2026-12-26T21:06:15Z",
-      "homepage": "https://exchangecirculars.com/",
-      "owner": "rhnvrm",
-      "topics": [],
-      "latest": {
-        "id": "commit:rhnvrm/exchange-circulars:95e660e0a8ee1214105f38a33f360fbfa1846abe",
-        "repo": "rhnvrm/exchange-circulars",
-        "kind": "Commit",
-        "title": "ci: use ubuntu-latest runner for circular updates",
-        "url": "https://github.com/rhnvrm/exchange-circulars/commit/95e660e0a8ee1214105f38a33f360fbfa1846abe",
-        "at": "2026-12-03T10:59:24Z"
       }
     }
   ]
