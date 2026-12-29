@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:03:29+00:00",
+  "updated_at": "2026-12-29T08:18:06+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -123,7 +123,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-28T02:05:34Z",
+      "pushed_at": "2026-12-29T07:36:10Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -138,7 +138,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-28T00:34:19Z",
+      "pushed_at": "2026-12-29T05:54:21Z",
       "homepage": "",
       "owner": "oddship",
       "topics": []
@@ -153,8 +153,38 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-27T16:04:23Z",
+      "pushed_at": "2026-12-29T05:50:53Z",
       "homepage": "https://reading-list.oddship.net",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "oddship.net",
+      "full_name": "oddship/oddship.net",
+      "url": "https://github.com/oddship/oddship.net",
+      "description": "oddship.net website",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-28T17:00:20Z",
+      "homepage": "https://oddship.net",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-28T14:31:10Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
     },
@@ -191,21 +221,6 @@
     {
       "private": false,
       "visibility": "public",
-      "name": "oddship.net",
-      "full_name": "oddship/oddship.net",
-      "url": "https://github.com/oddship/oddship.net",
-      "description": "oddship.net website",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-21T15:52:01Z",
-      "homepage": "https://oddship.net",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
       "name": "nixos-update-manager",
       "full_name": "oddship/nixos-update-manager",
       "url": "https://github.com/oddship/nixos-update-manager",
@@ -224,21 +239,6 @@
         "nixos",
         "rust"
       ]
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-21T03:45:11Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
-      "owner": "oddship",
-      "topics": []
     },
     {
       "private": false,
@@ -564,7 +564,7 @@
       "url": "https://github.com/rhnvrm/mattermost-cli",
       "description": "Mattermost CLI for humans and agents",
       "language": "Python",
-      "stars": 13,
+      "stars": 14,
       "archived": false,
       "pushed_at": "2026-06-29T03:57:14Z",
       "homepage": "https://rhnvrm.github.io/mattermost-cli/",
@@ -1685,6 +1685,22 @@
     }
   ],
   "activity": [
+    {
+      "id": "commit:oddship/pi-roam-plugins:c27085c61003598e04f7d2de6c10f80b93f09391",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "feat(genui): update interaction guidance",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/c27085c61003598e04f7d2de6c10f80b93f09391",
+      "at": "2026-12-29T05:54:16Z"
+    },
+    {
+      "id": "commit:oddship/pi-roam-plugins:974a66783154885e0b944a28d1cc808ef4e8cc9e",
+      "repo": "oddship/pi-roam-plugins",
+      "kind": "Commit",
+      "title": "feat(trackers): log measurements and Wordle scores with charts and CSV import",
+      "url": "https://github.com/oddship/pi-roam-plugins/commit/974a66783154885e0b944a28d1cc808ef4e8cc9e",
+      "at": "2026-12-28T03:00:56Z"
+    },
     {
       "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
       "repo": "oddship/pi-roam-plugins",
@@ -4736,8 +4752,29 @@
   ],
   "days": [
     {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "id": "commit:oddship/pi-roam-plugins:c27085c61003598e04f7d2de6c10f80b93f09391",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "feat(genui): update interaction guidance",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/c27085c61003598e04f7d2de6c10f80b93f09391",
+          "at": "2026-12-29T05:54:16Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "items": [
+        {
+          "id": "commit:oddship/pi-roam-plugins:974a66783154885e0b944a28d1cc808ef4e8cc9e",
+          "repo": "oddship/pi-roam-plugins",
+          "kind": "Commit",
+          "title": "feat(trackers): log measurements and Wordle scores with charts and CSV import",
+          "url": "https://github.com/oddship/pi-roam-plugins/commit/974a66783154885e0b944a28d1cc808ef4e8cc9e",
+          "at": "2026-12-28T03:00:56Z"
+        },
         {
           "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
           "repo": "oddship/pi-roam-plugins",
@@ -7896,17 +7933,17 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-28T00:34:19Z",
+      "pushed_at": "2026-12-29T05:54:21Z",
       "homepage": "",
       "owner": "oddship",
       "topics": [],
       "latest": {
-        "id": "commit:oddship/pi-roam-plugins:7acd148300a1fbafd88e46dcf715defedd79b5a4",
+        "id": "commit:oddship/pi-roam-plugins:c27085c61003598e04f7d2de6c10f80b93f09391",
         "repo": "oddship/pi-roam-plugins",
         "kind": "Commit",
-        "title": "fix(connectors): report push failures by stage without leaking Git output",
-        "url": "https://github.com/oddship/pi-roam-plugins/commit/7acd148300a1fbafd88e46dcf715defedd79b5a4",
-        "at": "2026-12-28T00:33:50Z"
+        "title": "feat(genui): update interaction guidance",
+        "url": "https://github.com/oddship/pi-roam-plugins/commit/c27085c61003598e04f7d2de6c10f80b93f09391",
+        "at": "2026-12-29T05:54:16Z"
       }
     },
     {
@@ -7965,7 +8002,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-21T03:45:11Z",
+      "pushed_at": "2026-12-28T14:31:10Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
