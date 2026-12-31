@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:53:20+00:00",
+  "updated_at": "2026-12-31T07:56:19+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -123,9 +123,24 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-30T06:35:39Z",
+      "pushed_at": "2026-12-31T06:37:10Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
+      "name": "logchef-nix",
+      "full_name": "oddship/logchef-nix",
+      "url": "https://github.com/oddship/logchef-nix",
+      "description": "Native Nix package and NixOS module for Logchef",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-30T13:00:22Z",
+      "homepage": "https://oddship.github.io/logchef-nix/",
+      "owner": "oddship",
       "topics": []
     },
     {
@@ -140,21 +155,6 @@
       "archived": false,
       "pushed_at": "2026-12-30T04:26:27Z",
       "homepage": "https://reading-list.oddship.net",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "logchef-nix",
-      "full_name": "oddship/logchef-nix",
-      "url": "https://github.com/oddship/logchef-nix",
-      "description": "Native Nix package and NixOS module for Logchef",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-29T13:40:48Z",
-      "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": []
     },
@@ -8002,7 +8002,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-29T13:40:48Z",
+      "pushed_at": "2026-12-30T13:00:22Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
