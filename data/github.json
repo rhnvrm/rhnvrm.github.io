@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:56:19+00:00",
+  "updated_at": "2027-01-01T08:12:36+00:00",
   "event_gaps": [],
   "public_repositories": [
     "TannerMidd/pi-pocket",
@@ -116,6 +116,21 @@
     {
       "private": false,
       "visibility": "public",
+      "name": "reading-list",
+      "full_name": "oddship/reading-list",
+      "url": "https://github.com/oddship/reading-list",
+      "description": "Source code and project notes on GitHub.",
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2027-01-01T06:05:22Z",
+      "homepage": "https://reading-list.oddship.net",
+      "owner": "oddship",
+      "topics": []
+    },
+    {
+      "private": false,
+      "visibility": "public",
       "name": "exchange-circulars",
       "full_name": "rhnvrm/exchange-circulars",
       "url": "https://github.com/rhnvrm/exchange-circulars",
@@ -123,7 +138,7 @@
       "language": "Python",
       "stars": 11,
       "archived": false,
-      "pushed_at": "2026-12-31T06:37:10Z",
+      "pushed_at": "2027-01-01T05:05:12Z",
       "homepage": "https://exchangecirculars.com/",
       "owner": "rhnvrm",
       "topics": []
@@ -138,23 +153,8 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-30T13:00:22Z",
+      "pushed_at": "2026-12-31T13:18:15Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
-      "owner": "oddship",
-      "topics": []
-    },
-    {
-      "private": false,
-      "visibility": "public",
-      "name": "reading-list",
-      "full_name": "oddship/reading-list",
-      "url": "https://github.com/oddship/reading-list",
-      "description": "Source code and project notes on GitHub.",
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-12-30T04:26:27Z",
-      "homepage": "https://reading-list.oddship.net",
       "owner": "oddship",
       "topics": []
     },
@@ -8002,7 +8002,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-12-30T13:00:22Z",
+      "pushed_at": "2026-12-31T13:18:15Z",
       "homepage": "https://oddship.github.io/logchef-nix/",
       "owner": "oddship",
       "topics": [],
